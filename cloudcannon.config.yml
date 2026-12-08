@@ -1,6 +1,6 @@
-_schema: _schema
 paths:
   uploads: uploads
+  uploads_use_relative_path: false
   static: ''
   dam_uploads: ''
   dam_static: ''
@@ -43,12 +43,70 @@ _inputs:
     type: text
     hidden: true
     cascade: true
-
+  text:
+    type: html
+    options:
+      allow_resize: true
+      allow_custom_markup: false
+      remove_custom_markup: false
+      initial_height: 320
+      blockquote: false
+      bold: true
+      bulletedlist: true
+      code: false
+      copyformatting: false
+      embed: false
+      expandable: false
+      format: p, h1,h2,h3,h4
+      horizontalrule: true
+      image: true
+      image_size_attributes: false
+      indent: false
+      italic: true
+      link: true
+      numberedlist: true
+      outdent: false
+      redo: false
+      removeformat: true
+      resize_style: contain
+      snippet: false
+      strike: false
+      styles: /editor.css
+      subscript: false
+      superscript: false
+      table: false
+      underline: true
+      undo: false
+      required: false
+      required_message:
+      min_length:
+      min_length_message:
+      max_length:
+      max_length_message:
+      pattern:
+      pattern_message:
+      min_graphemes:
+      min_graphemes_message:
+      max_graphemes:
+      max_graphemes_message:
+      min_words:
+      min_words_message:
+      max_words:
+      max_words_message:
+      locale:
+      empty_type: 'null'
+    context:
+      title:
+      icon:
+      content:
+      open:
+    cascade: true
 _structures:
   blocks:
     style: modal
     values:
-      - label: banner
+      - default: false
+        label: banner
         picker_preview:
           text: banner
           subtext:
@@ -57,41 +115,60 @@ _structures:
           image:
           metadata:
           gallery:
-            image:
             icon:
             icon_color:
+            image:
             fit:
         tags:
+        place_groups_below: false
+        tabbed: false
         value:
           _id: banner
           media:
-            image: 
+            image:
               src: images/pencils.jpg
               alt: test
               mobile-src:
               mobile-alt:
               bg-position: bottom left
             video:
-              - 
-                src: /images/WEBSITE-BANNER-MOBILE.mp4
+              - src: /images/WEBSITE-BANNER-MOBILE.mp4
                 type: mp4
           content:
-            heading-above-image: 
-              text: <h1>test Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium debitis ex quidem reiciendis placeat? Aspernatur ea nisi reprehenderit reiciendis repellendus eius harum totam iure ipsum autem aliquam, facilis aliquid provident.</h1>
+            heading-above-image:
+              text: <h1>test Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Accusantium debitis ex quidem reiciendis placeat? Aspernatur ea
+                nisi reprehenderit reiciendis repellendus eius harum totam iure
+                ipsum autem aliquam, facilis aliquid provident.</h1>
               max-width: 15rem
               overlap: 5vw
-            image: 
-                src: images/pencils.jpg
-                alt: test
+            image:
+              src: images/pencils.jpg
+              alt: test
             content-under-image:
-                text: <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?</p>
-                column-count: 2
-                max-width: 70rem
+              text: <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt
+                adipisci necessitatibus corrupti architecto rem tempore, laborum
+                voluptate dolor animi, minima illum beatae magni voluptatum?
+                Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor
+                sit amet consectetur, adipisicing elit. Labore sunt adipisci
+                necessitatibus corrupti architecto rem tempore, laborum
+                voluptate dolor animi, minima illum beatae magni voluptatum?
+                Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor
+                sit amet consectetur, adipisicing elit. Labore sunt adipisci
+                necessitatibus corrupti architecto rem tempore, laborum
+                voluptate dolor animi, minima illum beatae magni voluptatum?
+                Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor
+                sit amet consectetur, adipisicing elit. Labore sunt adipisci
+                necessitatibus corrupti architecto rem tempore, laborum
+                voluptate dolor animi, minima illum beatae magni voluptatum?
+                Soluta quaerat velit eligendi. Voluptatibus?</p>
+              column-count: 2
+              max-width: 70rem
             aspect:
               - position:
-                  top: 
+                  top:
                   bottom: 5vh
-                  left: 
+                  left:
                   right: 5vh
                 text: <p>test more things </p>
           style:
@@ -101,7 +178,6 @@ _structures:
             section-padding:
               vertical: 5vh
               horizontal: 5vh
-
 _snippets_templates:
   jekyll_liquid_include:
     snippet: '{% include [[name]] [[args]] %}'
@@ -120,7 +196,7 @@ _snippets_templates:
             ref: jekyll_liquid_format
 _snippets_definitions:
   jekyll_liquid_format:
-    root_value_delimiter: '='
+    root_value_delimiter: =
     root_pair_delimiter:
       - ''
     array_boundary:
@@ -129,10 +205,10 @@ _snippets_definitions:
     array_delimiter: ','
     string_boundary:
       - '"'
-      - ''''
+      - "'"
     forbidden_tokens:
       - '%}'
-      - '-%}'
+      - -%}
       - '}}'
       - ','
 _snippets:
