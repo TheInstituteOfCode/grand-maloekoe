@@ -9,6 +9,17 @@
 
 /* Custom CSS */
 
+:root {
+        --blue-light: '#7cafca';
+        --blue: '#3C6285';
+        --blue-dark: '#2a445d';
+        --blue-darkest: '#2B3F50';
+        --beige-lightest: '#f7f8f6';
+        --beige-light: '#eeeeeb';
+        --beige: '#e7e8e3';
+        --beige-dark: '#cfd1c7';
+}
+
 html {
   scroll-behavior: smooth; /* this enables smooth scrolling between internal links */
 }

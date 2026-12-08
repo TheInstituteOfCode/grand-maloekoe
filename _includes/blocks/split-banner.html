@@ -24,11 +24,11 @@
     {% if text-accents.text != "" %}
     
         <div class="absolute z-10" style="
-        {% if aspect.position.top != '' %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
-        {% if aspect.position.left != '' %} left: {{aspect.position.left}}; {% elsif aspect.position.right != '' %}text-align: right; right: {{aspect.position.right}}; {% else %}text-align: center;{% endif %}
-        max-width: {{aspect.position.max-width}};
+        {% if text-accents.position.top != '' %} top: {{text-accents.position.top}}; {% elsif text-accents.position.bottom %} bottom: {{text-accents.position.bottom}};{% endif %}
+        {% if text-accents.position.left != '' %} left: {{text-accents.position.left}}; {% elsif text-accents.position.right != '' %}text-align: right; right: {{text-accents.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{text-accents.position.max-width}};
         ">
-        {{aspect.text}}
+        {{text-accents.text}}
         </div>
         {% endif %}
     {% endfor %}

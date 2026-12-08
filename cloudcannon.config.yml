@@ -385,41 +385,43 @@ _structures:
         place_groups_below: false
         tabbed: false
         value:
-          _id: split-banner-both-images
-          media:
-            left:
-              image:
-                src: /images/tender-watching.jpg
-                alt: test
-                object-position: left
-              text-accents:
-                - position:
-                    top:
-                    bottom: 5vh
-                    left:
-                    right: 5vh
-                    max-width:
-                  text:
-            right:
-              image:
-                src: /images/tender-watching.jpg
-                alt: test
-                object-position: left
-              text-accents:
-                - position:
-                    top:
-                    bottom: 5vh
-                    left:
-                    right: 5vh
-                    max-width:
-                  text:
-          style:
-            min-height: 100vh
-            bg-color: '#fff'
-            text-color: '#000'
-            section-padding:
-              vertical: 0
-              horizontal: 0
+            - _id: split-banner-both-images
+              media:
+                left:
+                  image:
+                    src: /images/tender-watching.jpg
+                    alt: test
+                    object-position: left
+                  text-accents:
+                      -
+                        position:
+                          top: 5vw
+                          bottom: ''
+                          left: 5vw
+                          right: ''
+                          max-width: 10rem
+                        text: <p>Teluk Ambon, Spice Islands </p>
+                right:
+                  image:
+                    src: /images/tender-watching.jpg
+                    alt: test
+                    object-position: left
+                  text-accents:
+                      -
+                        position:
+                          top: 5vw
+                          bottom: ''
+                          left: 5vw
+                          right: ''
+                          max-width: 10rem
+                        text: <p>Teluk Ambon, Spice Islands </p>
+              style:
+                min-height: 100vh
+                bg-color: '#fff'
+                text-color: '#000'
+                section-padding:
+                  vertical: 0
+                  horizontal: 0
       
 _snippets_templates:
   jekyll_liquid_include:
