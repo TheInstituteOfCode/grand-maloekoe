@@ -1,36 +1,37 @@
 ---
 layout: default
 blocks:
-  -
-    _id: banner
+  - _id: banner
     media:
-      image: 
+      image:
         src: images/pencils.jpg
         alt: test
         mobile-src:
         mobile-alt:
         bg-position: bottom left
       video:
-        - 
-          src: /images/WEBSITE-BANNER-MOBILE.mp4
+        - src: /images/WEBSITE-BANNER-MOBILE.mp4
           type: mp4
     content:
-      heading-above-image: 
-        text: <h1>test Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium debitis ex quidem reiciendis placeat? Aspernatur ea nisi reprehenderit reiciendis repellendus eius harum totam iure ipsum autem aliquam, facilis aliquid provident.</h1>
+      heading-above-image:
+        text: <h1>test Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Accusantium debitis ex quidem reiciendis placeat? Aspernatur ea nisi
+          reprehenderit reiciendis repellendus eius harum totam iure ipsum autem
+          aliquam, facilis aliquid provident.</h1>
         max-width: 15rem
         overlap: 5vw
-      image: 
-          src: images/pencils.jpg
-          alt: test
+      image:
+        src:
+        alt:
       content-under-image:
-          text: <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?</p>
-          column-count: 2
-          max-width: 70rem
+        text:
+        column-count: 0
+        max-width:
       aspect:
         - position:
-            top: 
+            top:
             bottom: 5vh
-            left: 
+            left:
             right: 5vh
           text: <p>test more things </p>
     style:
@@ -41,10 +42,6 @@ blocks:
         vertical: 5vh
         horizontal: 5vh
 ---
-
-
-
-
 {% for block in site.blocks %}
 <section id="{{forloop.index}}-section">
   <style media="screen">
@@ -55,7 +52,7 @@ blocks:
   </div>
 
   <div class="heading-block grid grid-cols-2">
-    <h2 class="">{{block.heading}}</h2>
+    <h2>{{block.heading}}</h2>
     <div class=" text-right">
       <a class="demo button" onclick="$('#{{forloop.index}}-section .demo-info').slideToggle()">Show Code </a>
     </div>
@@ -67,7 +64,7 @@ blocks:
       <h3>HTML</h3>
       <pre>
             <code class="language-html">
-              {{block.html_code_block | replace: "<", "&#60;"}}
+              {{block.html_code_block | replace: "<", "<"}}
             </code>
           </pre>
     </div>
@@ -94,5 +91,5 @@ blocks:
     </div>
     {% endif %}
 
-</section>
+</div></section>
 {% endfor %}
