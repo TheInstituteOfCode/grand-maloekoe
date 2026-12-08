@@ -87,12 +87,12 @@ blocks:
       heading-above-image:
         text: <h1 class="text-[5vw]">BUILT TO <em>WORK</em><br />EVOLVED FOR <em>EXPLORATION</em></h1>
         max-width: 50vw
-        overlap: 05vw
+        overlap: 3vw
       image:
         src: /uploads/boat.png
         alt: boat
       content-under-image:
-        text: "<p>Every ship carries her past with her. Grand Maloekoe's is written in
+        text: "<p class='text-justify'>Every ship carries her past with her. Grand Maloekoe's is written in
           steel. Before she carried guests, she was built to carry out hard jobs
           at sea, in any weather, far from help. Everything since has been built
           on that foundation. Her hull was cut from heavy steel, her frame built
@@ -104,7 +104,7 @@ blocks:
           she was made for. She has become a yacht. She has never stopped being
           a ship.</p>"
         column-count: 2
-        max-width: 50%
+        max-width: 60%
       text-accents:
         - position:
             top:
@@ -124,29 +124,30 @@ blocks:
     _id: grid-images
     grid:
         - 
-            src: uploads/boat.png
+            src: images/home-landscape-1.jpg
             alt:
         - 
-            src: images/pencils.jpg
-            alt: to remove
+            src: images/home-landscape-2.jpg
+            alt: 
         - 
-            src: images/wellness-2.jpg
-            alt: to remove
+            src: images/home-landscape-3.jpg
+            alt: 
     
     content:
       left:
         text: >
-          <h3>DESTINATION GUIDE</h3><h2>An Archipelago without edges</h2><p>Stretched along the equator between two oceans, Indonesia is the largest archipelago on Earth: more than 17,000 islands, some topped by smoking volcanoes, others barely bigger than a sandbar. Beneath them lies the Coral Triangle, the richest marine region on the planet, where reefs hold more species of coral and fish than anywhere else.</p><p>Above the waterline, the variety is human. More than 700 languages are spoken here. Almost every island has its own way of building a house, weaving a cloth or greeting a stranger arriving by sea, and that greeting usually comes with a smile and an invitation to stay a little longer.</p>
+          <h3 class="font-sans text-xs">DESTINATION GUIDE</h3><h2>An <i>Archipelago</i><br> without edges</h2><p>Smoke drifts from a crater rim at first light. Somewhere below, a hidden cove holds a reef no guidebook mentions. Dragons pace the dry hills, whales move through the deep straits, and in villages reached only by sea, people still weave, build and dance as their ancestors did. This isn't the Indonesia of postcards. It's older and wilder, and it is still waiting at the edge of the map.</p>
       right:
         text: >
-          <h3>Grand Maloekoe was built for a country like this. With the range to cross the archipelago end to end, she can take you almost anywhere within it and, where seasons and permits allow, beyond its borders. </h3>
+          <div class="pl-[20%]">
+          <h4 class="uppercase text-sm">Grand Maloekoe was built for a country like this. With the range to cross the archipelago end to end, she can take you almost anywhere. </h4></div>
 
     style:
-      min-height: 100vh
+      min-height: 50vh
       bg-color: '#fff'
       text-color: '#000'
       section-padding:
-          vertical: 15vw
+          vertical: 5vw
           horizontal: 5vw
   - _id: banner
     media:
@@ -242,7 +243,7 @@ blocks:
           alt: test
           object-position: left
     style:
-      min-height: 100vh
+      min-height: auto
       bg-color: '#fff'
       text-color: '#000'
       section-padding:
