@@ -1,0 +1,20 @@
+<section class="grid grid-cols-2 gap-8">
+<div class="flex flex-col justify-end {% if block.grid-position == 'left' %} order-2 {% endif %}">
+    <div>
+        {{block.content.text}}
+    </div>
+
+</div>
+
+<div class="flex flex-col gap-8">
+    {% for image in block.grid %}
+        <img src="{{image.src}}" alt="{{image.alt}}">
+    {% endfor %}
+</div>
+</section>
+
+
+<style>
+   {% include repeated/styleSet.css %}
+   
+</style>
