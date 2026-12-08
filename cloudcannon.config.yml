@@ -139,7 +139,7 @@ _structures:
               alt: test
               mobile-src:
               mobile-alt:
-              bg-position: bottom left
+              object-position: bottom left
             video:
               - src: /images/WEBSITE-BANNER-MOBILE.mp4
                 type: mp4
@@ -175,19 +175,68 @@ _structures:
               max-width: 70rem
             aspect:
               - position:
-                  top:
+                  top: ''
                   bottom: 5vh
-                  left:
+                  left: ''
                   right: 5vh
                   max-width:
                 text: <p>test more things </p>
           style:
             min-height: 100vh
-            bg-color: '#272'
+            bg-color: '#fff'
             text-color: '#000'
             section-padding:
               vertical: 5vh
               horizontal: 5vh
+      - default: false
+        label: split-banner
+        picker_preview:
+          text: split-banner
+          subtext:
+          icon:
+          icon_color:
+          image:
+          metadata:
+          gallery:
+            icon:
+            icon_color:
+            image:
+            fit:
+        tags:
+        place_groups_below: false
+        tabbed: false
+        value:
+          _id: split-banner
+          content:
+            top:
+              text: <p>This is your moment to create a memories escape in perfect harmony with your surroundings.</p> 
+              max-width: 70%
+              text-alignment:
+              position: left
+            bottom:
+              text: >
+                <p>Sail east from Labuan Bajo and the famous anchorages are behind you by breakfast. The charts grow older and the islands get smaller and stranger: volcanoes that still erupt, straits where whales pass in the deep, villages where bronze drums keep time with the ancestors. Grand Maloekoe is a 30-metre steel expedition yacht, built to reach the others. She takes one group at a time, with no fixed itinerary, wherever the season, the sea and your curiosity lead.</p>
+              max-width: 50%
+              text-alignment: 
+              position: right
+            content-padding:
+                vertical: 15vw
+                horizontal: 5vw
+                internal: 1rem
+          media:
+            image:
+              src: /images/pencils.jpg
+              alt: test
+              object-position: left
+            image-position: right
+
+          style:
+              min-height: 100vh
+              bg-color: '#fff'
+              text-color: '#000'
+              section-padding:
+                vertical: 0
+                horizontal: 0
 _snippets_templates:
   jekyll_liquid_include:
     snippet: '{% include [[name]] [[args]] %}'
