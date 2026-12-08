@@ -477,6 +477,9 @@ video {
 .block {
   display: block;
 }
+.inline-block {
+  display: inline-block;
+}
 .flex {
   display: flex;
 }
@@ -485,6 +488,9 @@ video {
 }
 .h-full {
   height: 100%;
+}
+.w-\[15rem\] {
+  width: 15rem;
 }
 .w-auto {
   width: auto;
@@ -526,6 +532,9 @@ video {
 .gap-6 {
   gap: 1.5rem;
 }
+.gap-8 {
+  gap: 2rem;
+}
 .gap-\[15vw\] {
   gap: 15vw;
 }
@@ -554,6 +563,12 @@ video {
 .\!p-0 {
   padding: 0px !important;
 }
+.p-1 {
+  padding: 0.25rem;
+}
+.p-4 {
+  padding: 1rem;
+}
 .px-\[5vw\] {
   padding-left: 5vw;
   padding-right: 5vw;
@@ -562,14 +577,27 @@ video {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
+.text-left {
+  text-align: left;
+}
 .text-center {
   text-align: center;
 }
 .text-right {
   text-align: right;
 }
+.font-sans {
+  font-family: outfit, ui-sans-serif;
+}
+.font-serif {
+  font-family: ivyora-display, ui-serif;
+}
 .uppercase {
   text-transform: uppercase;
+}
+.text-beige-light {
+  --tw-text-opacity: 1;
+  color: rgb(238 238 235 / var(--tw-text-opacity));
 }
 .transition {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
@@ -606,14 +634,14 @@ a {
   h2, h3, h4, h5, h6 {
     line-height: 1;
     margin-bottom: 0.8rem;
-    font-family: 'ivy-display', serfif ;
+    font-family: 'ivyora-display', serfif ;
     font-weight: 300;
   }
 
   h2  { font-size: 2.2rem;  }
   h3  { font-size: 1.8rem;  }
   h4  { font-size: 1.4rem;  }
-  p   { font-size: 1rem;  }
+  p   { font-size: 0.9rem;  }
 
   p, ul {
      margin-bottom: 0.8rem;
@@ -662,11 +690,11 @@ a {
 /*this is where you can chand the color of the buttons*/
 .burger-button span{
   width: 40px;
-  border: 2px solid #fff;
+  border: 1px solid #fff;
   background-color: #fff;
   display: block;
-  border-radius: 22px;
-  transition: 2s;
+  border-radius: 2px;
+  /* transition: 2s; */
 }
 .burger-button.active span{
   border-color: #2B3F50;
@@ -712,13 +740,12 @@ a {
     left:100vw;
     right: -100vw;
     bottom: 0vh;
-    background-color: #f9f9f9;
-    padding:5px;
+    background-color: #3C6285;
+    padding:5%;
     box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.1);
     z-index: 8;
   transition:1s;
-    align-content:space-around;
-  justify-content:space-around;
+  justify-content: end;
   flex-direction:column;
 }
 .burger-menu.active{
@@ -729,9 +756,11 @@ a {
   text-decoration: none;
   font-size: 20px;
   font-weight: 300;
-  color: #C3BFBC;
   display:block;
   padding:5px 15px;
-  text-align:center;
   white-space:nowrap;
+  color: #eeeeeb;
+}
+.burger-menu a:hover {
+  color: #7cafca;
 }

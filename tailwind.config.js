@@ -27,8 +27,8 @@ module.exports = {
       current: 'currentColor',
       blue: {
         light: '#7cafca',
-        DEFAULT: '#3a87b0',
-        dark: '#257AA8',
+        DEFAULT: '#3C6285',
+        dark: '#2a445d',
         darkest: '#2B3F50',
       },
       beige: {
