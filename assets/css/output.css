@@ -486,8 +486,20 @@ video {
 .grid {
   display: grid;
 }
+.hidden {
+  display: none;
+}
+.h-\[20vw\] {
+  height: 20vw;
+}
 .h-full {
   height: 100%;
+}
+.h-\[60vw\] {
+  height: 60vw;
+}
+.min-h-\[20vw\] {
+  min-height: 20vw;
 }
 .w-\[15rem\] {
   width: 15rem;
@@ -783,4 +795,12 @@ a {
 }
 .burger-menu a:hover {
   color: #7cafca;
+}
+@media (min-width: 768px) {
+  .md\:block {
+    display: block;
+  }
+  .md\:h-\[20vw\] {
+    height: 20vw;
+  }
 }
