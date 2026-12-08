@@ -2,7 +2,30 @@
 layout: base
 ---
 
-
+<header class="grid grid-cols-3 bg-[#2B3F50] text-white py-2 px-[5vw] items-center">
+  <div>
+  </div>
+  <div class="text-center">
+    <a href="/">
+      <img src="/assets/grand-maloekoe-logo-white 2.svg" alt="Grand maloekoe logo">
+    </a>
+  </div>
+  <div class="flex justify-end items-center">
+    <a href="#">
+      book now
+    </a>
+    <div class="burger-button">
+              <span class="burger-top"></span>
+              <span class="burger-middle"></span>
+              <span class="burger-bottom"></span>
+          </div>
+          <div class="burger-menu">
+            <a href="">Home</a>
+            <a href="">Food</a>
+            <a href="">Drink</a>
+          </div>
+  </div>
+</header>
 
  {% for block in page.blocks %}
           <div class="relative" id="section-{{forloop.index}}">
