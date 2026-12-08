@@ -22,12 +22,28 @@ module.exports = {
       '8xl': ['6rem', '1'],
       '9xl': ['8rem', '1'],
     },
+    colors: {
+      transparent: 'transparent',
+      current: 'currentColor',
+      blue: {
+        light: '#19F2FF',
+        DEFAULT: '#1fb6ff',
+        dark: '#257AA8',
+        darkest: '#2B3F50',
+      },
+      beige: 
+        lightest: '#f7f8f6',
+        light: '#eeeeeb',
+        DEFAULT: '#3C6285',
+        dark: '#cfd1c7',
+      },
+    },
     fontFamily: {
-      'sans': ['proxima-nova', 'ui-sans-serif'],
-      'sans-tight': ['proxima-nova-condensed', 'ui-sans-serif'],
-      'mono': ['Inconsolata', 'ui-mono', 'monospace'],
-      'soft': ['proxima-soft', 'ui-sans-serif'],
-      'soft-tight': ['proxima-soft-condensed', 'ui-sans-serif'],
+      'sans': ['outfit', 'ui-sans-serif'], 
+      'sans-tight': ['outfit', 'ui-sans-serif'],
+      'script': ['adventures-unlimited', 'ui-mono', 'monospace'],
+      'body': ['martel', 'ui-serif'],
+      'serif': ['ivyora-display', 'ui-sserif'],
     },
     extend: {
       lineHeight: {
@@ -39,9 +55,6 @@ module.exports = {
         '5p': '5%',
         '10p': '10%',
         '15p': '15%',
-      },
-      aspectRatio: {
-        '5/3': '5 / 3',
       },
       minHeight:{
         '100': '100vh',
