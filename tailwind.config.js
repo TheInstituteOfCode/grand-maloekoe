@@ -22,6 +22,27 @@ module.exports = {
       '8xl': ['6rem', '1'],
       '9xl': ['8rem', '1'],
     },
+    colors: {
+      transparent: 'transparent',
+      current: 'currentColor',
+      blue: {
+        light: '#19F2FF',
+        DEFAULT: '#1fb6ff',
+        dark: '#257AA8',
+        darkest: '#2B3F50',
+      },
+      pink: {
+        light: '#ff7ce5',
+        DEFAULT: '#3C6285',
+        dark: '#ff16d1',
+      },
+      gray: {
+        darkest: '#1f2d3d',
+        dark: '#3c4858',
+        DEFAULT: '#c0ccda',
+        light: '#e0e6ed',
+        lightest: '#f9fafc',
+    },
     fontFamily: {
       'sans': ['outfit', 'ui-sans-serif'], 
       'sans-tight': ['outfit', 'ui-sans-serif'],
