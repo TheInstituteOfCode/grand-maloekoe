@@ -31,17 +31,12 @@ module.exports = {
         dark: '#257AA8',
         darkest: '#2B3F50',
       },
-      pink: {
-        light: '#ff7ce5',
+      beige: 
+        lightest: '#f7f8f6',
+        light: '#eeeeeb',
         DEFAULT: '#3C6285',
-        dark: '#ff16d1',
+        dark: '#cfd1c7',
       },
-      gray: {
-        darkest: '#1f2d3d',
-        dark: '#3c4858',
-        DEFAULT: '#c0ccda',
-        light: '#e0e6ed',
-        lightest: '#f9fafc',
     },
     fontFamily: {
       'sans': ['outfit', 'ui-sans-serif'], 
