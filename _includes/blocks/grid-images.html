@@ -1,6 +1,6 @@
 <section>
 
-    <div class="grid gap-6 relative mb-8 ">
+    <div class="grid image-grid gap-6 relative mb-8 ">
         <div class="relative h-[60vw] md:h-[20vw]">
             <img class="w-full h-full object-cover object-center absolute inset-0" src="{{block.grid[0].src}}" alt="{{block.grid[0].alt}}">
         </div>
@@ -27,12 +27,12 @@
 
 <style>
    {% include repeated/styleSet.css %}
-   #section-{{forloop.index}} .grid {
-   grid-template-columns: 1fr 2fr 1fr;
+   #section-{{forloop.index}} .image-grid {
+   grid-template-columns: 4fr 6fr 3.6fr;
    }
 
    @media  (max-width: 768px)  {
-       #section-{{forloop.index}} .grid {
+       #section-{{forloop.index}} .image-grid {
      grid-template-columns: 1fr;
     }
    }
