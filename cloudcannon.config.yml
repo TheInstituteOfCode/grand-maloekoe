@@ -173,7 +173,7 @@ _structures:
                 Soluta quaerat velit eligendi. Voluptatibus?</p>
               column-count: 2
               max-width: 70rem
-            aspect:
+            text-accents:
               - position:
                   top: ''
                   bottom: 5vh
