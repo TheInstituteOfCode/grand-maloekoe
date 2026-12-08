@@ -44,10 +44,39 @@ _inputs:
     hidden: true
     cascade: true
   text:
-    type: textarea
+    type: html
     options:
-      empty_type: 'null'
-      show_count: true
+      allow_resize: true
+      allow_custom_markup: false
+      remove_custom_markup: false
+      initial_height: 320
+      blockquote: false
+      bold: true
+      bulletedlist: true
+      code: false
+      copyformatting: false
+      embed: false
+      expandable: false
+      format: p, h1,h2,h3,h4
+      horizontalrule: true
+      image: true
+      image_size_attributes: false
+      indent: false
+      italic: true
+      link: true
+      numberedlist: true
+      outdent: false
+      redo: false
+      removeformat: true
+      resize_style: contain
+      snippet: false
+      strike: false
+      styles: /editor.css
+      subscript: false
+      superscript: false
+      table: false
+      underline: true
+      undo: false
       required: false
       required_message:
       min_length:
@@ -65,6 +94,12 @@ _inputs:
       max_words:
       max_words_message:
       locale:
+      empty_type: 'null'
+    context:
+      title:
+      icon:
+      content:
+      open:
     cascade: true
 _structures:
   blocks:
