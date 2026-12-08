@@ -1,15 +1,42 @@
-<section class="p-0">
-    <div class="bg-[#2B3F50]" style="
-        padding-top: {{block.content.content-padding.vertical | default: 5vw}};
-        padding-bottom: {{block.content.content-padding.vertical | default: 5vw}};
-        padding-right: {{block.content.content-padding.horizontal | default: 5vw}}; 
-        padding-left: {{block.content.content-padding.horizontal | default: 5vw}}; 
+<section class="!p-0">
+    <div class="bg-[#2B3F50] text-white" style="
+        padding-top: {{block.style.section-padding.vertical | default: 5vw}};
+        padding-right: {{block.style.section-padding.horizontal | default: 5vw}}; 
+        padding-left: {{block.style.section-padding.horizontal | default: 5vw}};
+        padding-bottom: 3rem;
         ">
 
-
-        
+    <div>
+        <div class="svg-container relative mb-8" >
+            {% for svg in block.svgs %}
+                <img class="svg-image h-full w-auto mx-auto absolute inset-0 object-contain{% unless forloop.first %} faded-out{% endunless %}" src="{{svg.src}}" alt="{{svg.alt}}" data-link="{{forloop.index}}">
+            {% endfor %}
+        </div>
+        <div class="text-right svg-buttons">
+            {% for svg in block.svgs %}
+            <span class="svg-button cursor-pointer" data-link="{{forloop.index}}">
+                {{svg.heading}} 
+            </span>
+            {% unless forloop.last %} // {% endunless %}
+            {% endfor %}
+        </div>
     </div>
 
+    </div>
+    <div class="grid grid-cols-2 gap-[15vw]" style="
+        padding-top: 3rem;
+        padding-bottom: {{block.style.section-padding.vertical | default: 5vw}};
+        padding-right: {{block.style.section-padding.horizontal | default: 5vw}}; 
+        padding-left: {{block.style.section-padding.horizontal | default: 5vw}};"
+        >
+        <div>
+            {{block.content.heading.text}}
+        </div>
+        <div class="columns-2">
+            {{block.content.paragraph.text}}
+
+        </div>
+    </div>
 
 
 </section>
@@ -17,4 +44,43 @@
 <style>
    {% include repeated/styleSet.css %}
 
+    .svg-container{
+        aspect-ratio: 4/2;
+    }
+
+    .svg-image {
+        opacity: 1;
+        transition: all 1s;
+    }
+
+   img.faded-out {
+    opacity: 0;
+   }
+
+
 </style>
+
+<script>
+    const svgs = document.querySelectorAll('.svg-container img')
+    const buttons = document.querySelectorAll('.svg-buttons span')
+
+    console.log(svgs, buttons)
+
+    buttons.forEach(button => {
+        button.addEventListener( 'click', () => {
+            target = button.dataset.link
+
+            svgs.forEach(svg => {
+                if (svg.dataset.link == target) {
+                    svg.classList.remove('faded-out')
+                } else {
+                    svg.classList.add('faded-out')
+
+                }
+            })
+
+            console.log(button,target)
+        })
+    })
+
+</script>
