@@ -35,7 +35,7 @@
             {{block.content.content-under-image.text}}
         </div>            
     </div>
-    {% for aspect in block.content.aspect %}
+    {% for text-accents in block.content.text-accents %}
         <div class="absolute z-10" style="
         {% if aspect.position.top != '' %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
         {% if aspect.position.left != '' %} left: {{aspect.position.left}}; {% elsif aspect.position.right != '' %}text-align: right; right: {{aspect.position.right}}; {% else %}text-align: center;{% endif %}

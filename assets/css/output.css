@@ -526,6 +526,9 @@ video {
 .gap-6 {
   gap: 1.5rem;
 }
+.gap-8 {
+  gap: 2rem;
+}
 .gap-\[15vw\] {
   gap: 15vw;
 }

@@ -269,7 +269,14 @@ _structures:
               alt: test
               object-position: left
             image-position: right
-
+            text-accents:
+              - position:
+                  top:
+                  bottom: 5vh
+                  left:
+                  right: 5vh
+                  max-width:
+                text:
           style:
               min-height: 100vh
               bg-color: '#fff'
