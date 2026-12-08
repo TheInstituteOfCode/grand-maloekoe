@@ -592,6 +592,9 @@ video {
 .font-serif {
   font-family: ivyora-display, ui-serif;
 }
+.text-\[5vw\] {
+  font-size: 5vw;
+}
 .uppercase {
   text-transform: uppercase;
 }
@@ -631,7 +634,7 @@ a {
   }
 
 
-  h2, h3, h4, h5, h6 {
+  h1, h2, h3, h4, h5, h6 {
     line-height: 1;
     margin-bottom: 0.8rem;
     font-family: 'ivyora-display', serfif ;
