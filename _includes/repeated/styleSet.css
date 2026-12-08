@@ -1,0 +1,13 @@
+#section-{{forloop.index}} section {
+        {% if block.style.min-height %} min-height: {{block.style.min-height}}; {% endif %}
+        
+        {% if block.style.bg-color %} background-color: {{block.style.bg-color}}; {% endif %}
+        
+        {% if block.style.text-color %} color: {{block.style.text-color}}; {% endif %}
+        
+        {% if block.style.section-padding.vertical %} padding-top: {{block.style.section-padding.vertical}}; 
+        padding-bottom: {{block.style.section-padding.vertical}}; {% endif %}
+        
+        {% if block.style.section-padding.horizontal %} padding-right: {{block.style.section-padding.horizontal}}; 
+        padding-left: {{block.style.section-padding.horizontal}}; {% endif %}
+    }

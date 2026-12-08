@@ -1,0 +1,63 @@
+window.addEventListener('load', () => {
+  const lazyVideos = Array.from(document.querySelectorAll('video.lazy-vid'));
+  if (!lazyVideos.length) return;
+
+  // ── 1️⃣ Detect slow/metered connections ──
+  const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  const isSlow = conn
+    ? conn.saveData === true
+      || ['slow-2g', '2g'].includes(conn.effectiveType || '')
+    : false;
+
+  if (isSlow) {
+    console.log('[LazyVid] slow/metered connection—skipping video loads');
+    return;
+  }
+
+  // ── 2️⃣ Helper to swap-in the right src & play ──
+  const loadAndPlay = vid => {
+    const isMobile = window.innerWidth < 768;
+    vid.querySelectorAll('source').forEach(srcEl => {
+      const mobileUrl  = srcEl.dataset.srcMobile;
+      const desktopUrl = srcEl.dataset.src;
+      const url = (isMobile && mobileUrl) ? mobileUrl : (desktopUrl || srcEl.src);
+      if (url && srcEl.src !== url) {
+        console.log(`[LazyVid] swapping in ${isMobile ? 'mobile' : 'desktop'} src:`, url);
+        srcEl.src = url;
+      }
+    });
+    vid.load();
+    vid.play().catch(e => console.warn('[LazyVid] play failed:', e));
+  };
+
+  // ── 3️⃣ Immediately load any in-view videos ──
+  const offscreen = [];
+  lazyVideos.forEach(vid => {
+    const r = vid.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) {
+      console.log('[LazyVid] hero/in-view on load, loading:', vid);
+      loadAndPlay(vid);
+    } else {
+      offscreen.push(vid);
+    }
+  });
+
+  if (!offscreen.length) return;
+
+  // ── 4️⃣ Intersection-observe the rest ──
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        console.log('[LazyVid] scrolled into view, loading:', entry.target);
+        loadAndPlay(entry.target);
+        obs.unobserve(entry.target);
+      }
+    });
+  }, {
+    root: null,
+    rootMargin: '200px',
+    threshold: 0.01
+  });
+
+  offscreen.forEach(vid => io.observe(vid));
+});

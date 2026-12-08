@@ -149,56 +149,10 @@ this is for a button on a dark background
 
 
 
-/* DEMO STYLES  */
+/* parent STYLES  */
 /*   */
 
 
-.example-block {
-  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+.text-balance-parent * {
+  text-wrap: balance;
 }
-
-.heading-block h2 {
-  padding: 1rem;
-  text-transform: uppercase;
-  font-weight: normal;
-  color: rgb(140, 140, 150);
-  font-size: 1.2rem;
-}
-
-.button.demo{
-  padding: 0.5rem;
-  font-size: 0.9rem;
-  border-radius: 2px;
-  cursor: pointer;
-  color: rgb(140, 140, 150);
-}
-
-
-.nav{
-  position: fixed;
-  background-color: rgb(60,60,65);
-  color: white;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  margin: 0;
-  padding: 1%;
-  text-align: center;
-}
-header a{
-display: inline-block;
-    padding: 0.5rem;
-}
-.not-fixed{
-  position: relative;
-  z-index: -5;
-}
-
-.bg-white,.demo-info{
-  background: #fff;
-  color: #222
-}
-.demo-info{
-  display:none;
-} 

@@ -1,0 +1,108 @@
+<section class="flex justify-center items-center">
+    <div class="relative z-10">
+        <div class="relative z-10 text-center text-balance-parent" style="
+            {% if block.content.heading-above-image.overlap %}  margin-bottom: -{{block.content.above-overlap}};{% endif %}
+            {% if block.content.heading-above-image.max-width %}
+            max-width: {{block.content.heading-above-image.max-width}};
+            margin-left:auto;
+            margin-right:auto;
+            {% endif %}
+            ">
+            {{block.content.heading-above-image.text}}
+        </div>
+        {% if block.content.image.src %}
+            <img src="{{block.content.image.src}}" alt="{{block.content.image.alt}}">
+        {% endif %}
+        <div class="relative z-10 text-center text-balance-parent bg-white gap-[5vw]" style="
+            {% if block.content.content-under-image.max-width %}
+            max-width: {{block.content.content-under-image.max-width}};
+            margin-left:auto;
+            margin-right:auto;
+            {% endif %}
+            {% if block.content.content-under-image.column-count %} 
+            column-count: {{block.content.content-under-image.column-count}} 
+            {% endif %}
+            ">
+            {{block.content.content-under-image.text}}
+        </div>            
+    </div>
+    {% for aspect in block.content.aspect %}
+        <div class="absolute z-10" style="
+        {% if aspect.position.top %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
+        {% if aspect.position.left %} left: {{aspect.position.left}}; {% elsif aspect.position.right %} right: {{aspect.position.right}};{% endif %}">
+        {{aspect.text}}
+        </div>
+    {% endfor %}
+    {% if block.media.image.src %}
+        <div class="absolute inset-0 bg-white">
+            <img class="h-full w-full object-cover" src="{{block.media.image.src}}" alt="{{block.media.image.alt}}" style="
+                object-position: {{block.media.image.bg-position}};
+                ">
+        </div>
+
+    {% endif %}
+    {% if block.media.video[0].src %}
+        <div class="absolute inset-0">
+                <video width="320" height="240" 
+    class="absolute inset-0 h-full w-full object-cover object-center {% unless forloop.first %} lazy-vid {% endunless %}" autoplay="" placeholder="{{block.media.image.src}}" muted>      
+    {% for video in block.media.video %}
+      <source 
+      {% unless forloop.first %}data-{% endunless %}src="{{video.src}}"
+      type="video/{{video.type}}">
+      {% endfor %}
+    </video>
+    </div>
+
+    {% endif %}
+    
+    
+</section>
+
+
+<style>
+   {% include repeated/styleSet.css %}
+
+</style>
+
+<!-- 
+
+  -
+    _id: banner
+    media:
+      image: 
+        src: images/pencils.jpg
+        alt: test
+        mobile-src:
+        mobile-alt:
+        bg-position: bottom left
+      video:
+        - 
+          src: /images/WEBSITE-BANNER-MOBILE.mp4
+          type: mp4
+    content:
+      heading-above-image: 
+        text: <h1>test Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium debitis ex quidem reiciendis placeat? Aspernatur ea nisi reprehenderit reiciendis repellendus eius harum totam iure ipsum autem aliquam, facilis aliquid provident.</h1>
+        max-width: 15rem
+        overlap: 5vw
+      image: 
+          src: images/pencils.jpg
+          alt: test
+      content-under-image:
+          text: <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum voluptate dolor animi, minima illum beatae magni voluptatum? Soluta quaerat velit eligendi. Voluptatibus?</p>
+          column-count: 2
+          max-width: 70rem
+      aspect:
+        - position:
+            top: 
+            bottom: 5vh
+            left: 
+            right: 5vh
+          text: <p>test more things </p>
+    style:
+      min-height: 100vh
+      bg-color: '#272'
+      text-color: '#000'
+      section-padding:
+        vertical: 5vh
+        horizontal: 5vh
+-->
