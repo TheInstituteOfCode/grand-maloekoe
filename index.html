@@ -91,6 +91,7 @@ blocks:
       image:
         src: /uploads/boat.png
         alt: boat
+        max-width: 70%
       content-under-image:
         text: "<p class='text-justify'>Every ship carries her past with her. Grand Maloekoe's is written in
           steel. Before she carried guests, she was built to carry out hard jobs
@@ -127,10 +128,10 @@ blocks:
             src: images/home-landscape-1.jpg
             alt:
         - 
-            src: images/home-landscape-2.jpg
+            src: images/home-landscape-3.jpg
             alt: 
         - 
-            src: images/home-landscape-3.jpg
+            src: images/home-landscape-2.jpg
             alt: 
     
     content:
@@ -245,6 +246,36 @@ blocks:
     style:
       min-height: auto
       bg-color: '#fff'
+      text-color: '#000'
+      section-padding:
+        vertical: 0
+        horizontal: 0
+  - _id: split-banner
+    content:
+      top:
+        text: <p class="text-right">Shaped by the sea, these coastlines carry generations of knowledge. Grand Maloekoe travels with care, making room for local voices, living traditions, and a closer understanding of each place.</p>
+        max-width: 70%
+        text-alignment:
+        position: right
+      bottom:
+        text: >
+          <h2 class="text-[4vw]">THE SEA CARRIES STORIES FORWARD.</h2>
+        max-width: 50%
+        text-alignment:
+        position: left
+      content-padding:
+        vertical: 5vw
+        horizontal: 5vw
+        internal: 1rem
+    media:
+      image:
+        src: /images/julia-diving.jpg
+        alt: test
+        object-position: left
+      image-position: right
+    style:
+      min-height: 100vh
+      bg-color: '#DFC185'
       text-color: '#000'
       section-padding:
         vertical: 0

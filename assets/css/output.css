@@ -498,6 +498,9 @@ video {
 .h-\[60vw\] {
   height: 60vw;
 }
+.h-\[30vw\] {
+  height: 30vw;
+}
 .w-\[15rem\] {
   width: 15rem;
 }
@@ -626,6 +629,9 @@ video {
 .text-sm {
   font-size: 0.875rem;
   line-height: 1.2;
+}
+.text-\[4vw\] {
+  font-size: 4vw;
 }
 .uppercase {
   text-transform: uppercase;
@@ -819,5 +825,8 @@ a {
   }
   .md\:h-\[20vw\] {
     height: 20vw;
+  }
+  .md\:h-\[30vw\] {
+    height: 30vw;
   }
 }
