@@ -27,13 +27,17 @@ a {
     color: inherit;
 }
 
-  
+  body {
+    font-family: 'Martel', serif;
+    font-weight: 300;
+  }
 
 
   h2, h3, h4, h5, h6 {
     line-height: 1;
     margin-bottom: 0.8rem;
-    @apply text-serif
+    font-family: 'ivy-display', serfif, 
+    font-weight: 300;
   }
 
   h2  { font-size: 2.2rem;  }
