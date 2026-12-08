@@ -101,6 +101,15 @@ _inputs:
       content:
       open:
     cascade: true
+  src:
+    type: file
+    label: Image
+    context:
+      title:
+      icon:
+      content:
+      open:
+    cascade: true
 _structures:
   blocks:
     style: modal
