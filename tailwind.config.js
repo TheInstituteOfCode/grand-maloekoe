@@ -26,15 +26,15 @@ module.exports = {
       transparent: 'transparent',
       current: 'currentColor',
       blue: {
-        light: '#19F2FF',
-        DEFAULT: '#1fb6ff',
+        light: '#7cafca',
+        DEFAULT: '#3a87b0',
         dark: '#257AA8',
         darkest: '#2B3F50',
       },
-      beige: 
+      beige: {
         lightest: '#f7f8f6',
         light: '#eeeeeb',
-        DEFAULT: '#3C6285',
+        DEFAULT: '#e7e8e3',
         dark: '#cfd1c7',
       },
     },
