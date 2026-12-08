@@ -1,0 +1,33 @@
+<section class="grid grid-cols-2">
+
+    <div class="relative">
+        <img class="h-full w-full object-cover object-center" src="{{block.media.left.image.src}}" alt="{{block.media.left.image.alt}}" style="object-position: {{block.media.left.image.object-position}};">
+    {% for text-accents in block.media.left.text-accents %}
+        <div class="absolute z-10" style="
+        {% if aspect.position.top != '' %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
+        {% if aspect.position.left != '' %} left: {{aspect.position.left}}; {% elsif aspect.position.right != '' %}text-align: right; right: {{aspect.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{aspect.position.max-width}};
+        ">
+        {{aspect.text}}
+        </div>
+    {% endfor %}
+    </div>
+    <div class="relative">
+        <img class="h-full w-full object-cover object-center" src="{{block.media.right.image.src}}" alt="{{block.media.right.image.alt}}" style="object-position: {{block.media.right.image.object-position}};">
+    {% for text-accents in block.media.right.text-accents %}
+        <div class="absolute z-10" style="
+        {% if aspect.position.top != '' %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
+        {% if aspect.position.left != '' %} left: {{aspect.position.left}}; {% elsif aspect.position.right != '' %}text-align: right; right: {{aspect.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{aspect.position.max-width}};
+        ">
+        {{aspect.text}}
+        </div>
+    {% endfor %}
+    </div>
+</section>
+
+
+<style>
+   {% include repeated/styleSet.css %}
+
+</style>

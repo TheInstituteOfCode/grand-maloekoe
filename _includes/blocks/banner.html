@@ -1,7 +1,7 @@
 <section class="flex justify-center items-center">
     <div class="relative z-10">
         <div class="relative z-10 text-center text-balance-parent" style="
-            {% if block.content.heading-above-image.overlap %}  margin-bottom: -{{block.content.above-overlap}};{% endif %}
+            {% if block.content.heading-above-image.overlap %}  margin-bottom: -{{block.content.heading-above-image.overlap}};{% endif %}
             {% if block.content.heading-above-image.max-width %}
             max-width: {{block.content.heading-above-image.max-width}};
             margin-left:auto;
@@ -24,7 +24,7 @@
             {% endif %}
 
             {% if block.content.content-under-image.column-count %} 
-            column-count: {{block.content.content-under-image.column-count}} 
+            column-count: {{block.content.content-under-image.column-count}};
             {% endif %}
              {% if block.content.content-under-image.max-width %}
             max-width: {{block.content.content-under-image.max-width}};
@@ -36,13 +36,15 @@
         </div>            
     </div>
     {% for text-accents in block.content.text-accents %}
+    {% if text-accents.text != "" %}
         <div class="absolute z-10" style="
-        {% if aspect.position.top != '' %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
-        {% if aspect.position.left != '' %} left: {{aspect.position.left}}; {% elsif aspect.position.right != '' %}text-align: right; right: {{aspect.position.right}}; {% else %}text-align: center;{% endif %}
-        max-width: {{aspect.position.max-width}};
+        {% if text-accents.position.top != '' %} top: {{text-accents.position.top}}; {% elsif text-accents.position.bottom != '' %} bottom: {{text-accents.position.bottom}};{% endif %}
+        {% if text-accents.position.left != '' %} left: {{text-accents.position.left}}; {% elsif text-accents.position.right != '' %}text-align: right; right: {{text-accents.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{text-accents.position.max-width}};
         ">
-        {{aspect.text}}
+        {{text-accents.text}}
         </div>
+        {% endif %}
     {% endfor %}
     {% if block.media.image.src %}
         <div class="absolute inset-0">
