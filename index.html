@@ -123,12 +123,13 @@ blocks:
   - _id: banner
     media:
       image:
-        src: /uploads/boat.png
+        src: /images/mules-island.png
         alt: boat
-        object-position: center
+        object-position: bottom
       video:
         - src:
           type: mp4
+      background-attachment: fixed
     content:
       heading-above-image:
         text: 
@@ -154,15 +155,71 @@ blocks:
             bottom: 5vw
             left: ''
             right: 5vw
-            max-width: 10rem
+            max-width: 8rem
           text: <p>17,000 ISLANDS TO EXPLORE</p>
+    style:
+      min-height: 90vh
+      bg-color: 'black'
+      text-color: 'white'
+      section-padding:
+        vertical: 15vw
+        horizontal: 5vw
+  - _id: banner
+    media:
+      image:
+        src:
+        alt: test
+        object-position: bottom left
+      video:
+        - src:
+          type: mp4
+    content:
+      heading-above-image:
+        text: <h1 class="text-[6vw]">INDONESIA <br>& BEYOND</h1>
+        max-width: 50vw
+        overlap: 3vw
+      image:
+        src: /images/mules-2.jpg
+        alt: boat
+        max-width: 50vw
+      content-under-image:
+        text: '<p>Stretched along the equator between two oceans, Indonesia is the largest archipelago on Earth: more than 17,000 islands, some crowned by smoking volcanoes, others barely bigger than a sandbar. Beneath them lies the Coral Triangle, the richest marine region on the planet, where reefs hold more species of coral and fish than anywhere else.</p> <p>Grand Maloekoe was built to explore and can take you across the archipelago and beyond. </p><p> <a class="font-sans uppercase tracking-wide" href="/destinations">Explore Destinations &nbsp; &nbsp; → </a></p>'
+        column-count: 1
+        max-width: 50%
+      text-accents:
+        - position:
+            top:
+            bottom: 5vh
+            left:
+            right: 5vh
+            max-width:
+          text:
+    style:
+      min-height:
+      bg-color: '#3C6285'
+      text-color: 'beige'
+      section-padding:
+        vertical: 15vw
+        horizontal: 5vw
+  - _id: split-banner-both-images
+    media:
+      left:
+        image:
+          src: /images/julia-reading.jpg
+          alt: test
+          object-position: left
+      right:
+        image:
+          src: /images/postcard-home.jpg
+          alt: test
+          object-position: left
     style:
       min-height: 100vh
       bg-color: '#fff'
       text-color: '#000'
       section-padding:
-        vertical: 15vw
-        horizontal: 5vw
+        vertical: 0
+        horizontal: 0
   -
     _id: svg-slider
     svgs:
