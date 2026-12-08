@@ -271,9 +271,9 @@ _structures:
             image-position: right
             text-accents:
               - position:
-                  top:
+                  top: ''
                   bottom: 5vh
-                  left:
+                  left: ''
                   right: 5vh
                   max-width:
                 text:
