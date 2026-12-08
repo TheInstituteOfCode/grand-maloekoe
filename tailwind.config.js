@@ -31,7 +31,7 @@ module.exports = {
         dark: '#257AA8',
         darkest: '#2B3F50',
       },
-      beige: 
+      beige: "#fff",
         lightest: '#f7f8f6',
         light: '#eeeeeb',
         DEFAULT: '#3C6285',
@@ -70,7 +70,4 @@ module.exports = {
         'portrait': '4/5',
       },
     },
-  },
-  plugins: [
-  ],
-}
+  }
