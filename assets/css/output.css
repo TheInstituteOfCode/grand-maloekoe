@@ -492,6 +492,12 @@ video {
 .h-full {
   height: 100%;
 }
+.h-\[20vw\] {
+  height: 20vw;
+}
+.h-\[60vw\] {
+  height: 60vw;
+}
 .w-\[15rem\] {
   width: 15rem;
 }
@@ -806,4 +812,12 @@ a {
 }
 .burger-menu a:hover {
   color: #7cafca;
+}
+@media (min-width: 768px) {
+  .md\:block {
+    display: block;
+  }
+  .md\:h-\[20vw\] {
+    height: 20vw;
+  }
 }
