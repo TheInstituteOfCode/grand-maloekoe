@@ -179,6 +179,7 @@ _structures:
                   bottom: 5vh
                   left:
                   right: 5vh
+                  max-width:
                 text: <p>test more things </p>
           style:
             min-height: 100vh
