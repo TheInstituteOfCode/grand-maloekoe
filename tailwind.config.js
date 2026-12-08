@@ -70,7 +70,4 @@ module.exports = {
         'portrait': '4/5',
       },
     },
-  },
-  plugins: [
-  ],
-}
+  }

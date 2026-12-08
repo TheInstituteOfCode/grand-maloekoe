@@ -321,6 +321,45 @@ _structures:
             section-padding:
               vertical: 15vw
               horizontal: 5vw
+      - default: false
+        label: vertical gallery
+        picker_preview:
+          text: vertical grid
+          subtext:
+          icon:
+          icon_color:
+          image:
+          metadata:
+          gallery:
+            icon:
+            icon_color:
+            image:
+            fit:
+        tags:
+        place_groups_below: false
+        tabbed: false
+        value:
+          _id: side-gallery
+          content:
+            text: <p>(a) Owners Suite</p><p>(b) Next Suite</p><p>(c) Third Suite</p>
+          grid:
+            - 
+                src: uploads/boat.png
+                alt:
+            - 
+                src: uploads/boat.png
+                alt:
+            - 
+                src: uploads/boat.png
+                alt:
+          grid-position: right
+          style:
+            min-height: 100vh
+            bg-color: '#fff'
+            text-color: '#000'
+            section-padding:
+              vertical: 5vw
+              horizontal: 5vw
 _snippets_templates:
   jekyll_liquid_include:
     snippet: '{% include [[name]] [[args]] %}'
