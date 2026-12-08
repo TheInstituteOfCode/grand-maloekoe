@@ -595,8 +595,17 @@ video {
 .text-\[5vw\] {
   font-size: 5vw;
 }
+.text-\[3vw\] {
+  font-size: 3vw;
+}
+.text-\[6vw\] {
+  font-size: 6vw;
+}
 .uppercase {
   text-transform: uppercase;
+}
+.tracking-wide {
+  letter-spacing: 0.025em;
 }
 .text-beige-light {
   --tw-text-opacity: 1;
