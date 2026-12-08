@@ -9,9 +9,9 @@ module.exports = {
   theme: {
     fontSize: {
       xs: ['0.75rem', '1.2'],
-      sm: ['0.875rem;', '1.2'],
+      sm: ['0.875rem', '1.2'],
       base: ['1rem', '1.2'],
-      lg: ['1.125rem;', '1.2'],
+      lg: ['1.125rem', '1.2'],
       xl: ['1.25rem', '1.2'],
       '2xl': ['1.5rem', '1.2'],
       '3xl': ['1.875rem', '1'],
@@ -43,7 +43,7 @@ module.exports = {
       'sans-tight': ['outfit', 'ui-sans-serif'],
       'script': ['adventures-unlimited', 'ui-mono', 'monospace'],
       'body': ['martel', 'ui-serif'],
-      'serif': ['ivyora-display', 'ui-sserif'],
+      'serif': ['ivyora-display', 'ui-serif'],
     },
     extend: {
       lineHeight: {
@@ -70,4 +70,6 @@ module.exports = {
         'portrait': '4/5',
       },
     },
-  }
+  },
+  plugins: [],
+};
