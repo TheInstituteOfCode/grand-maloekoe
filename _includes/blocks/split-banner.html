@@ -1,0 +1,31 @@
+<section class="grid grid-cols-2" style="gap:{{block.content.content-padding.internal}}">
+    <div class="text-section flex flex-col justify-between {% if block.media.image-position ==  'left' %} order-2 {% endif %}" style="
+        padding-top: {{block.content.content-padding.vertical | default: 5vw}};
+        padding-bottom: {{block.content.content-padding.vertical | default: 5vw}};
+        {% if block.media.image-position == 'left' %} 
+        padding-right: {{block.content.content-padding.horizontal | default: 5vw}};  
+        padding-left:  {{block.content.content-padding.internal | default: 2rem}};
+        {% else %}
+         padding-left: {{block.content.content-padding.horizontal | default: 5vw}};
+         padding-right:  {{block.content.content-padding.internal | default: 2rem}};
+         {% endif %}">
+        <div class="text-balance-parent {% if block.content.top.position == 'left' %} mr-auto {% else %} ml-auto {% endif %}" style="max-width:{{block.content.top.max-width}};
+        
+        ">
+            {{block.content.top.text}}
+        </div>
+        <div class="text-balance-parent {% if block.content.bottom.position == 'left' %} mr-auto {% else %} ml-auto {% endif %}" style="max-width:{{block.content.bottom.max-width}};">
+            {{block.content.bottom.text}}
+        </div>
+    </div>
+    <div>
+        <img class="h-full w-full object-cover object-center" src="{{block.media.image.src}}" alt="{{block.media.image.alt}}" style="object-position: {{block.media.image.object-position}};">
+
+    </div>
+</section>
+
+
+<style>
+   {% include repeated/styleSet.css %}
+
+</style>

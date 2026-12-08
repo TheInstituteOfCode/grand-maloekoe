@@ -6,9 +6,7 @@ blocks:
       image:
         src:
         alt: test
-        mobile-src:
-        mobile-alt:
-        bg-position: bottom left
+        object-position: bottom left
       video:
         - src: /images/WEBSITE-BANNER-MOBILE.mp4
           type: mp4
@@ -30,22 +28,54 @@ blocks:
             bottom: 5vh
             left:
             right: 5vh
+            max-width:
           text:
     style:
       min-height: 100vh
-      bg-color: '#272'
+      bg-color: '#fff'
       text-color: '#000'
       section-padding:
         vertical: 5vh
         horizontal: 5vh
-  - _id: banner
+  -
+    _id: split-banner
+    content:
+      top:
+        text: <p>This is your moment to create a memories escape in perfect harmony with your surroundings.</p> 
+        max-width: 70%
+        text-alignment:
+        position: left
+      bottom:
+        text: >
+          <p>Sail east from Labuan Bajo and the famous anchorages are behind you by breakfast. The charts grow older and the islands get smaller and stranger: volcanoes that still erupt, straits where whales pass in the deep, villages where bronze drums keep time with the ancestors. Grand Maloekoe is a 30-metre steel expedition yacht, built to reach the others. She takes one group at a time, with no fixed itinerary, wherever the season, the sea and your curiosity lead.</p>
+        max-width: 50%
+        text-alignment: 
+        position: right
+      content-padding:
+          vertical: 15vw
+          horizontal: 5vw
+          internal: 1rem
+    media:
+      image:
+        src: /images/pencils.jpg
+        alt: test
+        object-position: left
+      image-position: right
+
+    style:
+        min-height: 100vh
+        bg-color: '#fff'
+        text-color: '#000'
+        section-padding:
+          vertical: 0
+          horizontal: 0
+  - 
+    _id: banner
     media:
       image:
         src:
         alt: test
-        mobile-src:
-        mobile-alt:
-        bg-position: bottom left
+        object-position: bottom left
       video:
         - src:
           type: mp4
@@ -63,7 +93,7 @@ blocks:
           at sea, in any weather, far from help. Everything since has been built
           on that foundation. Her hull was cut from heavy steel, her frame built
           for harsh conditions and her engines chosen for endurance, not
-          speed.</p><p><br />The years since have taken her a long way from that
+          speed. The years since have taken her a long way from that
           shipyard: across two oceans, into the hands of explorers, through
           refits that brought fine timber, warm light and a quiet kind of
           elegance. Yet her bones are unchanged. Run a hand along her rail and
@@ -77,6 +107,7 @@ blocks:
             bottom: 5vh
             left:
             right: 5vh
+            max-width:
     style:
       min-height: 100vh
       bg-color: '#e7e8e3'
@@ -89,15 +120,13 @@ blocks:
       image:
         src: /uploads/boat.png
         alt: boat
-        mobile-src:
-        mobile-alt:
-        bg-position: center
+        object-position: center
       video:
         - src:
           type: mp4
     content:
       heading-above-image:
-        text: <h2>17,000 ISLANDS  TO EXPLORE</h2>
+        text: <h2>17,000 ISLANDS TO EXPLORE</h2>
         max-width: 15rem
         overlap: 5vw
       image:
@@ -124,31 +153,50 @@ blocks:
       aspect:
         - position:
             top: 5vw
-            bottom:
-            left:
-            right:
-          text: <p>INDONESIAN  ARCHIPELAGO</p>
+            bottom: 
+            left: ''
+            right: ''
+            max-width: 10rem
+          text: <p>INDONESIAN ARCHIPELAGO</p>
         - position:
             top: 5vw
             bottom:
-            left:
+            left: ''
             right: 5vw
-          text: <p>17,000 ISLANDS  TO EXPLORE</p>
+            max-width: 10rem
+          text: <p>17,000 ISLANDS TO EXPLORE</p>
         - position:
             top: ''
             bottom: 5vw
-            left:
+            left: ''
             right: ''
-          text: <p>INDONESIAN  ARCHIPELAGO</p><hr />
+            max-width: 10rem
+          text: <p>INDONESIAN ARCHIPELAGO</p>
         - position:
             top: ''
             bottom: 5vw
-            left:
+            left: ''
             right: 5vw
-          text: <p>17,000 ISLANDS  TO EXPLORE</p>
+            max-width: 10rem
+          text: <p>17,000 ISLANDS TO EXPLORE</p>
     style:
       min-height: 100vh
-      bg-color: '#272'
+      bg-color: '#fff'
+      text-color: '#000'
+      section-padding:
+        vertical: 15vw
+        horizontal: 5vw
+  -
+    _id: svg-slider
+    svgs:
+        - 
+          heading: INSIDE
+          scr:
+          alt:
+
+    style:
+      min-height: 100vh
+      bg-color: '#fff'
       text-color: '#000'
       section-padding:
         vertical: 15vw
