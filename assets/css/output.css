@@ -700,6 +700,12 @@ video {
   font-size: 0.75rem;
   line-height: 1.2;
 }
+.text-\[max\(5vw\2c 5rem\)\] {
+  font-size: max(5vw,5rem);
+}
+.text-\[max\(6vw\2c 6rem\)\] {
+  font-size: max(6vw,6rem);
+}
 .font-light {
   font-weight: 300;
 }
