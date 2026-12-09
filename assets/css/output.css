@@ -477,6 +477,24 @@ video {
 .mr-auto {
   margin-right: auto;
 }
+.mb-14 {
+  margin-bottom: 3.5rem;
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.mb-5 {
+  margin-bottom: 1.25rem;
+}
+.mt-10 {
+  margin-top: 2.5rem;
+}
+.mt-14 {
+  margin-top: 3.5rem;
+}
+.mt-3 {
+  margin-top: 0.75rem;
+}
 .block {
   display: block;
 }
@@ -536,6 +554,9 @@ video {
 .grid-cols-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+.grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
 .flex-col {
   flex-direction: column;
 }
@@ -566,8 +587,18 @@ video {
 .gap-\[5vw\] {
   gap: 5vw;
 }
+.gap-x-16 {
+  -moz-column-gap: 4rem;
+       column-gap: 4rem;
+}
+.gap-y-12 {
+  row-gap: 3rem;
+}
 .border {
   border-width: 1px;
+}
+.border-b {
+  border-bottom-width: 1px;
 }
 .border-solid {
   border-style: solid;
@@ -621,6 +652,12 @@ video {
 .pl-\[10vw\] {
   padding-left: 10vw;
 }
+.pb-14 {
+  padding-bottom: 3.5rem;
+}
+.pb-3 {
+  padding-bottom: 0.75rem;
+}
 .text-left {
   text-align: left;
 }
@@ -665,6 +702,22 @@ video {
 .text-\[1vw\] {
   font-size: 1vw;
 }
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.2;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
 .font-medium {
   font-weight: 500;
 }
@@ -674,14 +727,23 @@ video {
 .font-thin {
   font-weight: 100;
 }
+.font-semibold {
+  font-weight: 600;
+}
 .uppercase {
   text-transform: uppercase;
 }
 .italic {
   font-style: italic;
 }
+.leading-none {
+  line-height: 1;
+}
 .tracking-wide {
   letter-spacing: 0.025em;
+}
+.tracking-wider {
+  letter-spacing: 0.05em;
 }
 .text-\[beige\] {
   --tw-text-opacity: 1;
@@ -865,8 +927,14 @@ a {
   color: #7cafca;
 }
 @media (min-width: 768px) {
+  .md\:mb-0 {
+    margin-bottom: 0px;
+  }
   .md\:block {
     display: block;
+  }
+  .md\:grid {
+    display: grid;
   }
   .md\:hidden {
     display: none;
@@ -879,5 +947,9 @@ a {
   }
   .md\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .md\:text-6xl {
+    font-size: 3.75rem;
+    line-height: 1;
   }
 }
