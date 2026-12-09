@@ -741,6 +741,12 @@ video {
 .text-\[64vw\] {
   font-size: 64vw;
 }
+.text-\[max\(1vw\2c 1rem\)\] {
+  font-size: max(1vw,1rem);
+}
+.text-\[max\(4vw\2c 4rem\)\] {
+  font-size: max(4vw,4rem);
+}
 .font-light {
   font-weight: 300;
 }
@@ -953,6 +959,12 @@ a {
   .md\:mb-0 {
     margin-bottom: 0px;
   }
+  .md\:ml-auto {
+    margin-left: auto;
+  }
+  .md\:mr-auto {
+    margin-right: auto;
+  }
   .md\:block {
     display: block;
   }
@@ -970,6 +982,18 @@ a {
   }
   .md\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .md\:flex-row {
+    flex-direction: row;
+  }
+  .md\:pl-\[10vw\] {
+    padding-left: 10vw;
+  }
+  .md\:pl-\[20\%\] {
+    padding-left: 20%;
+  }
+  .md\:text-right {
+    text-align: right;
   }
   .md\:text-6xl {
     font-size: 3.75rem;
