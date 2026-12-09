@@ -563,6 +563,10 @@ video {
   --tw-bg-opacity: 1;
   background-color: rgb(43 63 80 / var(--tw-bg-opacity));
 }
+.bg-\[\#3C6285\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(60 98 133 / var(--tw-bg-opacity));
+}
 .object-contain {
   -o-object-fit: contain;
      object-fit: contain;
@@ -606,6 +610,9 @@ video {
 }
 .text-justify {
   text-align: justify;
+}
+.align-middle {
+  vertical-align: middle;
 }
 .font-sans {
   font-family: outfit, ui-sans-serif;
@@ -825,5 +832,8 @@ a {
   }
   .md\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
