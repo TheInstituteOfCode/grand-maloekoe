@@ -489,17 +489,17 @@ video {
 .hidden {
   display: none;
 }
-.h-full {
-  height: 100%;
-}
 .h-\[20vw\] {
   height: 20vw;
+}
+.h-\[30vw\] {
+  height: 30vw;
 }
 .h-\[60vw\] {
   height: 60vw;
 }
-.h-\[30vw\] {
-  height: 30vw;
+.h-full {
+  height: 100%;
 }
 .w-\[15rem\] {
   width: 15rem;
@@ -589,12 +589,6 @@ video {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
-.pl-8 {
-  padding-left: 2rem;
-}
-.pl-12 {
-  padding-left: 3rem;
-}
 .pl-\[20\%\] {
   padding-left: 20%;
 }
@@ -616,22 +610,22 @@ video {
 .font-serif {
   font-family: ivyora-display, ui-serif;
 }
+.text-\[4vw\] {
+  font-size: 4vw;
+}
 .text-\[5vw\] {
   font-size: 5vw;
 }
 .text-\[6vw\] {
   font-size: 6vw;
 }
-.text-xs {
-  font-size: 0.75rem;
-  line-height: 1.2;
-}
 .text-sm {
   font-size: 0.875rem;
   line-height: 1.2;
 }
-.text-\[4vw\] {
-  font-size: 4vw;
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1.2;
 }
 .uppercase {
   text-transform: uppercase;
