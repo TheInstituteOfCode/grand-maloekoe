@@ -643,6 +643,14 @@ video {
   --tw-text-opacity: 1;
   color: rgb(238 238 235 / var(--tw-text-opacity));
 }
+.text-beige {
+  --tw-text-opacity: 1;
+  color: rgb(231 232 227 / var(--tw-text-opacity));
+}
+.text-\[beige\] {
+  --tw-text-opacity: 1;
+  color: rgb(245 245 220 / var(--tw-text-opacity));
+}
 .transition {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
