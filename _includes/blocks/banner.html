@@ -35,14 +35,15 @@
             {{block.content.content-under-image.text}}
         </div>            
     </div>
-    {% for text-accents in block.content.text-accents %}
-    {% if text-accents.text != "" %}
+    {% for text-accent in block.content.text-accents %}
+    {% if text-accent.text != "" %}
         <div class="absolute z-10" style="
-        {% if text-accents.position.top != '' %} top: {{text-accents.position.top}}; {% elsif text-accents.position.bottom != '' %} bottom: {{text-accents.position.bottom}};{% endif %}
-        {% if text-accents.position.left != '' %} left: {{text-accents.position.left}}; {% elsif text-accents.position.right != '' %}text-align: right; right: {{text-accents.position.right}}; {% else %}text-align: center;{% endif %}
-        max-width: {{text-accents.position.max-width}};
+        {% if text-accent.color != '' %} color: {{text-accent.color}}; {% endif %} 
+        {% if text-accent.position.top != '' %} top: {{text-accent.position.top}}; {% elsif text-accent.position.bottom != '' %} bottom: {{text-accent.position.bottom}};{% endif %}
+        {% if text-accent.position.left != '' %} left: {{text-accent.position.left}}; {% elsif text-accent.position.right != '' %}text-align: right; right: {{text-accent.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{text-accent.position.max-width}};
         ">
-        {{text-accents.text}}
+        {{text-accent.text}}
         </div>
         {% endif %}
     {% endfor %}

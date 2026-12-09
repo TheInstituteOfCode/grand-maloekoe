@@ -462,6 +462,9 @@ video {
   margin-left: auto;
   margin-right: auto;
 }
+.mb-16 {
+  margin-bottom: 4rem;
+}
 .mb-8 {
   margin-bottom: 2rem;
 }
@@ -489,9 +492,6 @@ video {
 .hidden {
   display: none;
 }
-.h-\[20vw\] {
-  height: 20vw;
-}
 .h-\[30vw\] {
   height: 30vw;
 }
@@ -500,6 +500,9 @@ video {
 }
 .h-full {
   height: 100%;
+}
+.\!min-h-0 {
+  min-height: 0px !important;
 }
 .w-\[15rem\] {
   width: 15rem;
@@ -817,10 +820,10 @@ a {
   .md\:block {
     display: block;
   }
-  .md\:h-\[20vw\] {
-    height: 20vw;
-  }
   .md\:h-\[30vw\] {
     height: 30vw;
+  }
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
