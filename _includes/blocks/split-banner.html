@@ -9,12 +9,12 @@
          padding-left: {{block.content.content-padding.horizontal | default: 5vw}};
          padding-right:  {{block.content.content-padding.internal | default: 2rem}};
          {% endif %}">
-        <div class="text-balance-parent mb-16 {% if block.content.top.position == 'left' %} mr-auto {% else %} ml-auto {% endif %}" style="max-width:{{block.content.top.max-width}};
+        <div class="text-balance-parent mb-16 {% if block.content.top.position == 'left' %} md:mr-auto {% else %} md:ml-auto {% endif %}" style="max-width:{{block.content.top.max-width}};
         
         ">
             {{block.content.top.text}}
         </div>
-        <div class="text-balance-parent {% if block.content.bottom.position == 'left' %} mr-auto {% else %} ml-auto {% endif %}" style="max-width:{{block.content.bottom.max-width}};">
+        <div class="text-balance-parent {% if block.content.bottom.position == 'left' %} md:mr-auto {% else %} md:ml-auto {% endif %}" style="max-width:{{block.content.bottom.max-width}};">
             {{block.content.bottom.text}}
         </div>
     </div>

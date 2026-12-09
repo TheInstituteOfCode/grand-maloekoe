@@ -16,16 +16,14 @@
         </div>
 
         {% endif %}
-        <div class="relative z-10 text-center text-balance-parent gap-[5vw]" style="
+        <div class="relative z-10 text-center text-balance-parent gap-[5vw] content-under-image" style="
             {% if block.content.content-under-image.max-width %}
             max-width: {{block.content.content-under-image.max-width}};
             margin-left:auto;
             margin-right:auto;
             {% endif %}
 
-            {% if block.content.content-under-image.column-count %} 
-            column-count: {{block.content.content-under-image.column-count}};
-            {% endif %}
+
              {% if block.content.content-under-image.max-width %}
             max-width: {{block.content.content-under-image.max-width}};
             margin-left:auto;
@@ -76,6 +74,14 @@
 <style>
    {% include repeated/styleSet.css %}
 
+   {% if block.content.content-under-image.column-count %} 
+@media (min-width: 756px) {
+  .content-under-image{
+    column-count: {{block.content.content-under-image.column-count}};
+  }
+
+}
+            {% endif %}
 </style>
 
 <!-- 

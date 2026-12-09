@@ -930,6 +930,12 @@ a {
   .md\:mb-0 {
     margin-bottom: 0px;
   }
+  .md\:ml-auto {
+    margin-left: auto;
+  }
+  .md\:mr-auto {
+    margin-right: auto;
+  }
   .md\:block {
     display: block;
   }
@@ -953,6 +959,12 @@ a {
   }
   .md\:pl-\[10vw\] {
     padding-left: 10vw;
+  }
+  .md\:pl-\[20\%\] {
+    padding-left: 20%;
+  }
+  .md\:text-right {
+    text-align: right;
   }
   .md\:text-6xl {
     font-size: 3.75rem;
