@@ -22,6 +22,7 @@
 
 html {
   scroll-behavior: smooth; /* this enables smooth scrolling between internal links */
+  color: #383232;
 }
 
 * {
