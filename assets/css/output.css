@@ -563,10 +563,6 @@ video {
   --tw-bg-opacity: 1;
   background-color: rgb(43 63 80 / var(--tw-bg-opacity));
 }
-.bg-\[\#3C6285\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(60 98 133 / var(--tw-bg-opacity));
-}
 .object-contain {
   -o-object-fit: contain;
      object-fit: contain;

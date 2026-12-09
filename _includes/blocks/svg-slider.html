@@ -18,7 +18,7 @@
                 </div>
                 <div class="text-right svg-buttons">
                     {% for svg in block.svgs %}
-                    <span class="svg-button cursor-pointer" data-link="{{forloop.index}}">
+                    <span class="svg-button cursor-pointer {% if forloop.first %} active {% endif %}" data-link="{{forloop.index}}">
                         {{svg.heading}} 
                     </span>
                     {% unless forloop.last %} // {% endunless %}
@@ -61,7 +61,21 @@
    img.faded-out {
     opacity: 0;
    }
-
+   .svg-button{
+    position: relative;
+   }
+    .svg-button::after {
+        content: " ";
+        position: absolute;
+        bottom: -.1rem;
+        left:0;
+        width:0;
+        border-bottom: 1px solid white;
+        transition: all .2s;
+    }
+    .svg-button.active::after {
+        width: 100%;
+    }
 
 </style>
 
@@ -74,6 +88,15 @@
     buttons.forEach(button => {
         button.addEventListener( 'click', () => {
             target = button.dataset.link
+
+            buttons.forEach(testButton => {
+                if (testButton == button) {
+                    testButton.classList.add('active')
+                } else {
+                    testButton.classList.remove('active')
+                }
+            })
+
 
             svgs.forEach(svg => {
                 if (svg.dataset.link == target) {
