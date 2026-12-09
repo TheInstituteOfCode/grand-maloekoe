@@ -489,6 +489,9 @@ video {
 .mt-3 {
   margin-top: 0.75rem;
 }
+.mb-12 {
+  margin-bottom: 3rem;
+}
 .block {
   display: block;
 }
@@ -528,6 +531,9 @@ video {
 .w-min {
   width: -moz-min-content;
   width: min-content;
+}
+.max-w-\[1200px\] {
+  max-width: 1200px;
 }
 .grow {
   flex-grow: 1;
@@ -637,11 +643,22 @@ video {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
+.px-\[10vw\] {
+  padding-left: 10vw;
+  padding-right: 10vw;
+}
+.py-\[5vw\] {
+  padding-top: 5vw;
+  padding-bottom: 5vw;
+}
 .pb-14 {
   padding-bottom: 3.5rem;
 }
 .pb-3 {
   padding-bottom: 0.75rem;
+}
+.pl-\[10vw\] {
+  padding-left: 10vw;
 }
 .text-left {
   text-align: left;
@@ -705,6 +722,9 @@ video {
 }
 .text-\[max\(6vw\2c 6rem\)\] {
   font-size: max(6vw,6rem);
+}
+.text-\[4vw\] {
+  font-size: 4vw;
 }
 .font-light {
   font-weight: 300;

@@ -3,17 +3,19 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
   <head>
-    <head>
 
   <!-- Meta Data -->
 <meta charset="utf-8">
 
-    <!-- Meta data for SEO purposes. -->
-    <title> IOC Modular Blocks </title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <!-- Meta data for SEO purposes. Set title, description and image in each page's front matter; site-wide fallbacks are in _config.yaml -->
+    {% assign seo_title = page.title | default: site.title %}
+    {% assign seo_description = page.description | default: site.description %}
+    {% assign seo_image = page.image | default: site.image %}
+    <title>{{ seo_title | escape }}</title>
+    <meta name="description" content="{{ seo_description | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
 
-    <!-- meta data to tell the browser that your devide is responsive -->
+    <!-- meta data to tell the browser that your device is responsive -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
     <meta name="mobile-web-app-capable" content="yes">
@@ -21,12 +23,16 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
     <!--  Social media sharing META Tags -->
-    <meta property="og:title" content="IOC Modular Blocks">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
-    <meta property="og:url" content="/blocks">
-    <meta name="twitter:card" content="">
-    <meta name="og:site_name" content="<!-- ADD SITE NAME HERE -->">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ seo_title | escape }}">
+    <meta property="og:description" content="{{ seo_description | escape }}">
+    <meta property="og:image" content="{{ seo_image | absolute_url }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ seo_title | escape }}">
+    <meta name="twitter:description" content="{{ seo_description | escape }}">
+    <meta name="twitter:image" content="{{ seo_image | absolute_url }}">
 
 <!-- end of meta tags -->
 

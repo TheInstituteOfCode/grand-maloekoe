@@ -1,3 +1,8 @@
+title: Grand Maloekoe
+description: 'Grand Maloekoe is a 30-metre steel expedition yacht exploring Indonesia''s remote islands from Labuan Bajo, Flores.'
+image: /images/gm-home-hero.jpg
+url: '' # add the live domain here before launch, e.g. https://www.example.com (no trailing slash)
+
 collections:
   blocks:
     output: true

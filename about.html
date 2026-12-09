@@ -1,12 +1,15 @@
 ---
 layout: default
+title: 'Past & Present | Grand Maloekoe'
+description: 'Built in 1998 as an offshore support vessel and refitted for exploration, Grand Maloekoe takes 15 guests in 5 en-suite cabins across Indonesia.'
+image: /images/gm-about-hero.jpg
 blocks:
     - 
         _id: banner
         media:
             image:
                 src: /images/gm-about-hero.jpg
-                alt: test
+                alt: 'Grand Maloekoe at anchor in a calm bay below green hills and palm trees'
                 mobile-src:
                 mobile-alt:
                 object-position: right
@@ -65,40 +68,11 @@ blocks:
                 vertical: 5vh
                 horizontal: 5vh
     - 
-        _id: grid-images
-        grid:
-            - 
-                src: /images/about-gallery-1.jpg
-                alt:
-            - 
-                src: /images/about-gallery-2.jpg
-                alt: to remove
-            - 
-                src: /images/about-gallery-3.jpg
-                alt: to remove
-        content:
-            left:
-              text: >
-                <h2>A true <i>expedition</i> vessel</h2><p>Most charter yachts in Indonesia were built for calm bays and short hops between famous anchorages. Grand Maloekoe was built for the open sea. She began life in 1998 as an offshore support vessel, engineered by Halter Marine to work through heavy weather, far from port, for weeks at a time.
-                </p><p>That heritage still defines her. Her full-displacement steel hull moves through the swell rather than skipping across it, and fin stabilisers keep her steady at sea. Her range lets her cross the archipelago without refuelling, and she makes her own fresh water as she goes. A crew of fifteen, many of them shaped by a lifetime on these waters, keep her running.</p>
-                        
-            right:
-              text: >
-                <p class="uppercase md:pl-[10vw]">For guests, all of this simply means freedom. You can cross the Banda Sea with confidence, anchor off islands few boats can reach, and stay as long as you like when you get there.</p>
-
-        style:
-            min-height: 100vh
-            bg-color: '#fff'
-            text-color: '#000'
-            section-padding:
-                vertical: 5vw
-                horizontal: 5vw
-    - 
         _id: banner
         media:
             image:
-                src: /images/binoculars.jpg
-                alt: 
+                src: images/front-of-boat.jpg
+                alt: 'A guest at the bow of Grand Maloekoe as she cuts through the water'
                 mobile-src:
                 mobile-alt:
                 object-position: right
@@ -123,7 +97,7 @@ blocks:
                         left: ''
                         right: 5vh
                         max-width:
-                    text: <p>FIND your path...</p>
+                    text: <p class="uppercase"><i> Chart your own course </i></p>
                     color: '#fff'
                     
         style:
@@ -133,54 +107,83 @@ blocks:
             section-padding:
                 vertical: 5vh
                 horizontal: 5vh
+    - 
+        _id: grid-images
+        grid:
+            - 
+                src: images/about-gallery-1.jpg
+                alt: 'Close-up of Grand Maloekoe''s steel bow and anchor'
+            - 
+                src: images/about-gallery-2.jpg
+                alt: 'Grand Maloekoe at sea in the evening haze, with mountains behind'
+            - 
+                src: images/about-gallery-3.jpg
+                alt: 'The side deck walkway beneath the white superstructure'
+        content:
+            left:
+              text: >
+                <h2>A true <i>expedition</i> vessel</h2><p>Most charter yachts in Indonesia were built for calm bays and short hops between famous anchorages. Grand Maloekoe was built for the open sea. She began life in 1998 as an offshore support vessel, engineered by Halter Marine to work through heavy weather, far from port, for weeks at a time.
+                </p><p>That heritage still defines her. Her full-displacement steel hull moves through the swell rather than skipping across it, and fin stabilisers keep her steady at sea. Her range lets her cross the archipelago without refuelling, and she makes her own fresh water as she goes. A crew of fifteen, many of them shaped by a lifetime on these waters, keep her running.</p>
+                        
+            right:
+              text: >
+                <p class="uppercase pl-[10vw]">For guests, all of this simply means freedom. You can cross the Banda Sea with confidence, anchor off islands few boats can reach, and stay as long as you like when you get there.</p>
+
+        style:
+            min-height: 80vh
+            bg-color: '#fff'
+            text-color: '#000'
+            section-padding:
+                vertical: 5vw
+                horizontal: 5vw
+
     -
         _id: svg-slider
         svgs:
             - 
               heading: MAIN HOLD 
-              src: /images/map-komodo.svg
-              alt: dan was here
+              src: /images/layout-main-hold.svg
+              alt: 'Deck plan of the main hold'
             - 
               heading:  MAIN DECK 
-              src: /images/map-raja-ampat.svg
-              alt:
+              src: /images/layout-main-deck.svg
+              alt: 'Deck plan of the main deck'
             - 
               heading:  BRIDGE DECK 
-              src: /images/map-komodo.svg
-              alt: dan was here
+              src: /images/layout-bridge-deck.svg
+              alt: 'Deck plan of the bridge deck'
             - 
               heading:  SUNDECK
-              src: /images/map-raja-ampat.svg
-              alt:
+              src: /images/layout-sundeck.svg
+              alt: 'Deck plan of the sundeck'
         content:
             heading:
-              text: <h2>EXPLORE BEYOND THE NORM</h2>
-            paragraph:
-              text: <p>Each expedition begins with a route, but the most memorable moments are often found along the way. From the deck of Grand Maloekoe, Indonesia unfolds in changing coastlines, quiet anchorages, and islands shaped by generations of life at sea. Step ashore to encounter local traditions, stories, and landscapes that are easy to miss from afar. Between one destination and the next, the light shifts, the horizon opens, and the journey takes an unexpected turn. There is room to slow down, look closer, and discover a deeper connection to the places that make this archipelago extraordinary. Each expedition begins with a route, but the most memorable moments are often found along the way. From the deck of Grand Maloekoe, Indonesia unfolds in changing coastlines, quiet anchorages, and islands shaped by generations of life at sea. Step ashore to encounter local traditions, stories, and landscapes that are easy to miss from afar. Between one destination and the next, the light shifts, the horizon opens, and the journey takes an unexpected turn. There is room to slow down, look closer, and discover a deeper connection to the places that make this archipelago extraordinary. </p>
+              text: <h2 class="text-[4vw]">VESSEL <br> DECK PLAN</h2>
+            
         style:
-            min-height: 10vh
+            min-height: 70vh
             bg-color: '#3C6285'
             text-color: '#fff'
             section-padding:
-              vertical: 15vw
+              vertical: 10vw
               horizontal: 5vw
     -
         _id: side-gallery
         content:
-            text: <p>(a) Owners Suite</p><p>(b) Next Suite</p><p>(c) Third Suite</p>
+            text: <p>The salon windows are wide enough that the sea never feels far away, and it rarely stays that way for long. Most afternoons end with one more swim off the side, then a seat on deck as the sun drops behind the island.</p>
         grid: 
                 - 
-                    src: uploads/boat.png
-                    alt:
+                    src: /images/about-1.jpg
+                    alt: 'A guest relaxing on the salon sofa beside wide windows'
                 - 
-                    src: uploads/boat.png
-                    alt:
+                    src: /images/about-4.jpg
+                    alt: 'A guest diving off the side of the yacht into calm water'
                 - 
-                    src: uploads/boat.png
-                    alt:
+                    src: /images/about-3.jpg
+                    alt: 'A guest silhouetted at the salon window at sunset'
         grid-position: right
         style:
-            min-height: 10vh
+            min-height: 
             bg-color: '#fff'
             text-color: '#000'
             section-padding:
@@ -189,20 +192,20 @@ blocks:
     -
         _id: side-gallery
         content:
-                text: <p>(a) Owners Suite</p><p>(b) Next Suite</p><p>(c) Third Suite</p>
+                text: '<p>By five, the light over the hills has gone soft and a bottle of white is open on the aft deck. The afternoon is yours: a conversation, a book, or nothing at all.</p>'
         grid: 
                 - 
-                    src: uploads/boat.png
-                    alt:
+                    src: /images/about-2.jpg
+                    alt: 'Guests sharing drinks on deck with a member of the crew'
                 - 
-                    src: uploads/boat.png
-                    alt:
+                    src: /images/about-5.jpg
+                    alt: 'Two guests at the stern above the Grand Maloekoe name'
                 - 
-                    src: uploads/boat.png
-                    alt:
+                    src: /images/about-6.jpg
+                    alt: 'A guest reading on deck among the cushions'
         grid-position: left
         style:
-            min-height: 10vh
+            min-height: 
             bg-color: '#fff'
             text-color: '#000'
             section-padding:
