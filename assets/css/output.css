@@ -762,7 +762,7 @@ a {
 
 .burger-button {
   position:relative;
-  display: inline-block;
+  /* display: inline-block; */
   z-index: 9;
   padding: 8px;
 }
@@ -846,6 +846,9 @@ a {
 @media (min-width: 768px) {
   .md\:block {
     display: block;
+  }
+  .md\:hidden {
+    display: none;
   }
   .md\:h-\[30vw\] {
     height: 30vw;
