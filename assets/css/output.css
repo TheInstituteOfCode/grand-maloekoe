@@ -462,8 +462,17 @@ video {
   margin-left: auto;
   margin-right: auto;
 }
+.mb-14 {
+  margin-bottom: 3.5rem;
+}
 .mb-16 {
   margin-bottom: 4rem;
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.mb-5 {
+  margin-bottom: 1.25rem;
 }
 .mb-8 {
   margin-bottom: 2rem;
@@ -476,15 +485,6 @@ video {
 }
 .mr-auto {
   margin-right: auto;
-}
-.mb-14 {
-  margin-bottom: 3.5rem;
-}
-.mb-4 {
-  margin-bottom: 1rem;
-}
-.mb-5 {
-  margin-bottom: 1.25rem;
 }
 .mt-10 {
   margin-top: 2.5rem;
@@ -643,20 +643,17 @@ video {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
-.pl-\[20\%\] {
-  padding-left: 20%;
-}
-.pl-8 {
-  padding-left: 2rem;
-}
-.pl-\[10vw\] {
-  padding-left: 10vw;
-}
 .pb-14 {
   padding-bottom: 3.5rem;
 }
 .pb-3 {
   padding-bottom: 0.75rem;
+}
+.pl-\[10vw\] {
+  padding-left: 10vw;
+}
+.pl-\[20\%\] {
+  padding-left: 20%;
 }
 .text-left {
   text-align: left;
@@ -679,6 +676,13 @@ video {
 .font-serif {
   font-family: ivyora-display, ui-serif;
 }
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+}
+.text-\[1vw\] {
+  font-size: 1vw;
+}
 .text-\[4vw\] {
   font-size: 4vw;
 }
@@ -688,24 +692,6 @@ video {
 .text-\[6vw\] {
   font-size: 6vw;
 }
-.text-sm {
-  font-size: 0.875rem;
-  line-height: 1.2;
-}
-.text-xs {
-  font-size: 0.75rem;
-  line-height: 1.2;
-}
-.text-\[3vw\] {
-  font-size: 3vw;
-}
-.text-\[1vw\] {
-  font-size: 1vw;
-}
-.text-5xl {
-  font-size: 3rem;
-  line-height: 1;
-}
 .text-base {
   font-size: 1rem;
   line-height: 1.2;
@@ -714,21 +700,29 @@ video {
   font-size: 1.125rem;
   line-height: 1.2;
 }
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
 .text-xl {
   font-size: 1.25rem;
   line-height: 1.2;
 }
-.font-medium {
-  font-weight: 500;
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1.2;
 }
 .font-light {
   font-weight: 300;
 }
-.font-thin {
-  font-weight: 100;
+.font-medium {
+  font-weight: 500;
 }
 .font-semibold {
   font-weight: 600;
+}
+.font-thin {
+  font-weight: 100;
 }
 .uppercase {
   text-transform: uppercase;
@@ -947,10 +941,6 @@ a {
   }
   .md\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .md\:text-6xl {
-    font-size: 3.75rem;
-    line-height: 1;
   }
   .md\:text-6xl {
     font-size: 3.75rem;
