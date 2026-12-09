@@ -1,31 +1,32 @@
-<section class="grid grid-cols-2">
+<section class="grid md:grid-cols-2 !min-h-0">
 
-    <div class="relative">
-        <img class="h-full w-full object-cover object-center" src="{{block.media.left.image.src}}" alt="{{block.media.left.image.alt}}" style="object-position: {{block.media.left.image.object-position}};">
-    {% for text-accents in block.media.left.text-accents %}
+    <div class="relative flex justify-center items-center" style="min-height: {{block.style.min-height}};">
+        <img class="h-full w-full object-cover object-center absolute inset-0" src="{{block.media.left.image.src}}" alt="{{block.media.left.image.alt}}" style="object-position: {{block.media.left.image.object-position}}; object-fit: {{block.media.left.image.object-size}}">
+    {% for text-accent in block.media.left.text-accents %}
         <div class="absolute z-10" style="
-        {% if aspect.position.top != '' %} top: {{aspect.position.top}}; {% elsif aspect.position.bottom %} bottom: {{aspect.position.bottom}};{% endif %}
-        {% if aspect.position.left != '' %} left: {{aspect.position.left}}; {% elsif aspect.position.right != '' %}text-align: right; right: {{aspect.position.right}}; {% else %}text-align: center;{% endif %}
-        max-width: {{aspect.position.max-width}};
+        {% if text-accent.color != '' %} color: {{text-accent.color}}; {% endif %} 
+        {% if text-accent.position.top != '' %} top: {{text-accent.position.top}}; {% elsif text-accent.position.bottom %} bottom: {{text-accent.position.bottom}};{% endif %}
+        {% if text-accent.position.left != '' %} left: {{text-accent.position.left}}; {% elsif text-accent.position.right != '' %}text-align: right; right: {{text-accent.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{text-accent.position.max-width}};
         ">
-        {{aspect.text}}
+        {{text-accent.text}}
         </div>
     {% endfor %}
     </div>
-    <div class="relative">
-        <img class="h-full w-full object-cover object-center" src="{{block.media.right.image.src}}" alt="{{block.media.right.image.alt}}" style="object-position: {{block.media.right.image.object-position}};">
-    {% for text-accents in block.media.right.text-accents %}
+    <div class="relative flex justify-center items-center" style="min-height: {{block.style.min-height}};">
+        <img class="h-full w-full object-cover object-center absolute inset-0" src="{{block.media.right.image.src}}" alt="{{block.media.right.image.alt}}" style="object-position: {{block.media.right.image.object-position}};">
+    {% for text-accent in block.media.right.text-accents %}
         <div class="absolute z-10" style="
-        {% if text-accents.position.top != '' %} top: {{text-accents.position.top}}; {% elsif text-accents.position.bottom %} bottom: {{text-accents.position.bottom}};{% endif %}
-        {% if text-accents.position.left != '' %} left: {{text-accents.position.left}}; {% elsif astext-accentspect.position.right != '' %}text-align: right; right: {{text-accents.position.right}}; {% else %}text-align: center;{% endif %}
-        max-width: {{aspect.position.max-width}};
+        {% if text-accent.color != '' %} color: {{text-accent.color}}; {% endif %} 
+        {% if text-accent.position.top != '' %} top: {{text-accent.position.top}}; {% elsif text-accent.position.bottom %} bottom: {{text-accent.position.bottom}};{% endif %}
+        {% if text-accent.position.left != '' %} left: {{text-accent.position.left}}; {% elsif text-accent.position.right != '' %}text-align: right; right: {{text-accent.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{text-accent.position.max-width}};
         ">
-        {{aspect.text}}
+        {{text-accent.text}}
         </div>
     {% endfor %}
     </div>
 </section>
-
 
 <style>
    {% include repeated/styleSet.css %}

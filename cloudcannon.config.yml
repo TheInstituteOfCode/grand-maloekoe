@@ -181,6 +181,7 @@ _structures:
                   right: 5vh
                   max-width:
                 text: <p>test more things </p>
+                color: '#fff'
           style:
             min-height: 100vh
             bg-color: '#fff'
@@ -277,6 +278,7 @@ _structures:
                   right: 5vh
                   max-width:
                 text:
+                color: '#fff'
           style:
               min-height: 100vh
               bg-color: '#fff'
@@ -401,6 +403,7 @@ _structures:
                           right: ''
                           max-width: 10rem
                         text: <p>Teluk Ambon, Spice Islands </p>
+                        color: '#fff'
                 right:
                   image:
                     src: /images/tender-watching.jpg
@@ -415,6 +418,7 @@ _structures:
                           right: ''
                           max-width: 10rem
                         text: <p>Teluk Ambon, Spice Islands </p>
+                        color: '#fff'
               style:
                 min-height: 100vh
                 bg-color: '#fff'

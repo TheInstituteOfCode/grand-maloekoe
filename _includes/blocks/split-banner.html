@@ -1,4 +1,4 @@
-<section class="grid grid-cols-2" style="gap:{{block.content.content-padding.internal}}">
+<section class="grid md:grid-cols-2">
     <div class="text-section flex flex-col justify-between {% if block.media.image-position ==  'left' %} order-2 {% endif %}" style="
         padding-top: {{block.content.content-padding.vertical | default: 5vw}};
         padding-bottom: {{block.content.content-padding.vertical | default: 5vw}};
@@ -9,7 +9,7 @@
          padding-left: {{block.content.content-padding.horizontal | default: 5vw}};
          padding-right:  {{block.content.content-padding.internal | default: 2rem}};
          {% endif %}">
-        <div class="text-balance-parent {% if block.content.top.position == 'left' %} mr-auto {% else %} ml-auto {% endif %}" style="max-width:{{block.content.top.max-width}};
+        <div class="text-balance-parent mb-16 {% if block.content.top.position == 'left' %} mr-auto {% else %} ml-auto {% endif %}" style="max-width:{{block.content.top.max-width}};
         
         ">
             {{block.content.top.text}}
@@ -18,17 +18,18 @@
             {{block.content.bottom.text}}
         </div>
     </div>
-    <div class="relative">
+    <div class="relative hidden md:block">
         <img class="h-full w-full object-cover object-center" src="{{block.media.image.src}}" alt="{{block.media.image.alt}}" style="object-position: {{block.media.image.object-position}};">
-    {% for text-accents in block.media.text-accents %}
-    {% if text-accents.text != "" %}
+    {% for text-accent in block.media.text-accents %}
+    {% if text-accent.text != "" %}
     
         <div class="absolute z-10" style="
-        {% if text-accents.position.top != '' %} top: {{text-accents.position.top}}; {% elsif text-accents.position.bottom %} bottom: {{text-accents.position.bottom}};{% endif %}
-        {% if text-accents.position.left != '' %} left: {{text-accents.position.left}}; {% elsif text-accents.position.right != '' %}text-align: right; right: {{text-accents.position.right}}; {% else %}text-align: center;{% endif %}
-        max-width: {{text-accents.position.max-width}};
+        {% if text-accent.color != '' %} color: {{text-accent.color}}; {% endif %} 
+        {% if text-accent.position.top != '' %} top: {{text-accent.position.top}}; {% elsif text-accent.position.bottom %} bottom: {{text-accent.position.bottom}};{% endif %}
+        {% if text-accent.position.left != '' %} left: {{text-accent.position.left}}; {% elsif text-accent.position.right != '' %}text-align: right; right: {{text-accent.position.right}}; {% else %}text-align: center;{% endif %}
+        max-width: {{text-accent.position.max-width}};
         ">
-        {{text-accents.text}}
+        {{text-accent.text}}
         </div>
         {% endif %}
     {% endfor %}
@@ -38,5 +39,11 @@
 
 <style>
    {% include repeated/styleSet.css %}
+
+   @media (max-width: 768px) {
+       #section-{{forloop.index}} section {
+        min-height: 0;
+       }
+   }
 
 </style>
