@@ -646,6 +646,12 @@ video {
 .pl-\[20\%\] {
   padding-left: 20%;
 }
+.pl-8 {
+  padding-left: 2rem;
+}
+.pl-\[10vw\] {
+  padding-left: 10vw;
+}
 .pb-14 {
   padding-bottom: 3.5rem;
 }
@@ -690,12 +696,14 @@ video {
   font-size: 0.75rem;
   line-height: 1.2;
 }
+.text-\[3vw\] {
+  font-size: 3vw;
+}
+.text-\[1vw\] {
+  font-size: 1vw;
+}
 .text-5xl {
   font-size: 3rem;
-  line-height: 1;
-}
-.text-6xl {
-  font-size: 3.75rem;
   line-height: 1;
 }
 .text-base {
@@ -715,6 +723,9 @@ video {
 }
 .font-light {
   font-weight: 300;
+}
+.font-thin {
+  font-weight: 100;
 }
 .font-semibold {
   font-weight: 600;
@@ -937,8 +948,8 @@ a {
   .md\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .md\:text-7xl {
-    font-size: 4.5rem;
+  .md\:text-6xl {
+    font-size: 3.75rem;
     line-height: 1;
   }
   .md\:text-6xl {
