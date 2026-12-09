@@ -155,22 +155,7 @@ _structures:
               src: images/pencils.jpg
               alt: test
             content-under-image:
-              text: <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt
-                adipisci necessitatibus corrupti architecto rem tempore, laborum
-                voluptate dolor animi, minima illum beatae magni voluptatum?
-                Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor
-                sit amet consectetur, adipisicing elit. Labore sunt adipisci
-                necessitatibus corrupti architecto rem tempore, laborum
-                voluptate dolor animi, minima illum beatae magni voluptatum?
-                Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor
-                sit amet consectetur, adipisicing elit. Labore sunt adipisci
-                necessitatibus corrupti architecto rem tempore, laborum
-                voluptate dolor animi, minima illum beatae magni voluptatum?
-                Soluta quaerat velit eligendi. Voluptatibus?Lorem ipsum dolor
-                sit amet consectetur, adipisicing elit. Labore sunt adipisci
-                necessitatibus corrupti architecto rem tempore, laborum
-                voluptate dolor animi, minima illum beatae magni voluptatum?
-                Soluta quaerat velit eligendi. Voluptatibus?</p>
+              text: <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore sunt adipisci necessitatibus corrupti architecto rem tempore, laborum</p>
               column-count: 2
               max-width: 70rem
             text-accents:

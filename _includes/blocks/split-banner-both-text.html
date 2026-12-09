@@ -1,0 +1,22 @@
+<section class="grid md:grid-cols-3">
+    <div class="">
+            {{block.content.left.text}}
+    </div>
+    <div>
+
+    </div>
+    <div class="relative">
+        {{block.content.right.text}}
+    </div>
+</section>
+
+
+<style>
+   {% include repeated/styleSet.css %}
+
+   @media (min-width: 768px) {
+    #section-{{forloop.index}} .grid {
+        grid-template-columns:2fr 1fr 2fr;
+    }
+}
+</style>
