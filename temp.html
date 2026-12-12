@@ -5,8 +5,8 @@ layout: base
 
 <section class="grid grid-cols-2">
     <div class="square-ani-div relative flex justify-center items-center min-h-[100vw] md:min-h-[50vw]">
-        <img class="absolute object-center object-cover" src="uploads/boat.png" alt="boat">
-        <div class="relative z-10 p-[5vw] fadeIn">
+        <img class="absolute effect-image" src="uploads/boat.png" alt="boat">
+        <div class="relative z-10 p-[20%] fadeIn">
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam aut magnam neque adipisci explicabo soluta laboriosam, ullam natus perferendis ex obcaecati voluptatem blanditiis molestias ratione impedit. Nisi commodi distinctio nam?</p>
         </div>
     </div>
@@ -18,30 +18,29 @@ layout: base
 <style>
     .square-ani-div img {
         position: absolute;
-        height: 80%;
-        width: 80%;
-        top: 10%;
-        bottom: 10%;
-        left: 10%;
-        right: 10%;
-        transition: 5s;
+        object-fit: 50vw;
+        height: 100%;
+        width: 100%;
+        top: 0;
+        left: 0%;
+        clip-path: inset(15% 15% 15% 15%);
+        transition: all 5s;
     }
 
     .square-ani-div:hover img {
-        width: 100%;
-        height: 100%;
-        top: 0;
-        bottom: 0;
-        left: 0%;
-        right: 0%;
+        clip-path: inset(0% 0% 0% 0%);
+
     }
 
     .fadeIn {
+        position: relative;
+        top: 2rem;
         opacity: 0;
-        transition: opacity 2s;
+        transition: all 2s;
     }
     .fadeIn.onScreen {
         opacity: 1;
+        top: 0;
     }
 </style>
 
@@ -64,12 +63,11 @@ layout: base
 
     .demo-section img {
         position: absolute;
-        height: 20%;
-        width: 20%;
-        top: 40%;
-        bottom: 40%;
-        left: 40%;
-        right: 40%;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        clip-path: inset(10% 50%);
         transition: 5s;
     }
 
@@ -91,12 +89,7 @@ layout: base
     }
 
     .demo-section.in-view img {
-        width: 100%;
-        height: 100%;
-        top: 0;
-        bottom: 0;
-        left: 0%;
-        right: 0%;
+        clip-path: inset(0% 0%);
     }
 
     .demo-section.in-view h3 span {
