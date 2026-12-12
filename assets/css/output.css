@@ -534,6 +534,12 @@ video {
 .\!min-h-0 {
   min-height: 0px !important;
 }
+.min-h-\[100vw\] {
+  min-height: 100vw;
+}
+.min-h-screen {
+  min-height: 100vh;
+}
 .w-\[15rem\] {
   width: 15rem;
 }
@@ -687,6 +693,9 @@ video {
 .p-\[10vw\] {
   padding: 10vw;
 }
+.p-\[5vw\] {
+  padding: 5vw;
+}
 .px-5 {
   padding-left: 1.25rem;
   padding-right: 1.25rem;
@@ -800,6 +809,12 @@ video {
 }
 .text-\[max\(6vw\2c 6rem\)\] {
   font-size: max(6vw,6rem);
+}
+.text-\[max\(5vw\2c 2rem\)\] {
+  font-size: max(5vw,2rem);
+}
+.text-\[max\(6vw\2c 2rem\)\] {
+  font-size: max(6vw,2rem);
 }
 .font-light {
   font-weight: 300;
@@ -1038,6 +1053,9 @@ a {
   }
   .md\:h-\[30vw\] {
     height: 30vw;
+  }
+  .md\:min-h-\[50vw\] {
+    min-height: 50vw;
   }
   .md\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
