@@ -37,6 +37,10 @@ module.exports = {
         DEFAULT: '#e7e8e3',
         dark: '#cfd1c7',
       },
+      dark: {
+        DEFAULT: '#263240',
+        dark: '#1c2630',
+      },
     },
     fontFamily: {
       'sans': ['outfit', 'ui-sans-serif'], 

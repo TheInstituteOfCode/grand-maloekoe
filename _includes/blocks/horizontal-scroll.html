@@ -1,0 +1,121 @@
+{% comment %}
+  Horizontal scroll block.
+  The section pins to the screen and scrolling down slides the row of panels sideways.
+  Once the last panel is in view, the page carries on scrolling vertically.
+  On screens under 768px wide the panels simply stack.
+
+  Panel types:
+    - type: text    → top / bottom text, like split-banner
+    - type: image   → image filling the panel, optional padding (frame) and caption
+  Each panel takes a width (e.g. 40vw). Defaults: text 40vw, image 50vw.
+{% endcomment %}
+
+<section class="hscroll" data-hscroll>
+  <div class="hscroll-sticky">
+    <div class="hscroll-track">
+      {% for panel in block.panels %}
+        {% if panel.type == 'image' %}
+          {% assign panel_width = panel.width | default: '50vw' %}
+          <div class="hscroll-panel relative" style="--panel-width: {{panel_width}}; {% if panel.padding %}padding: {{panel.padding}};{% endif %} {% if panel.bg-color %}background-color: {{panel.bg-color}};{% endif %}">
+            <div class="relative h-full w-full">
+              <img class="absolute inset-0 h-full w-full" src="{{panel.image.src}}" alt="{{panel.image.alt}}" loading="lazy" style="object-fit: {{panel.image.object-size | default: 'cover'}}; object-position: {{panel.image.object-position | default: 'center'}};">
+              {% if panel.caption and panel.caption != '' %}
+                <div class="absolute z-10 top-[2vw] left-[2vw] max-w-[12rem]" style="{% if panel.caption-color %}color: {{panel.caption-color}};{% endif %}">
+                  {{panel.caption}}
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        {% else %}
+          {% assign panel_width = panel.width | default: '40vw' %}
+          <div class="hscroll-panel flex flex-col justify-between text-balance-parent" style="--panel-width: {{panel_width}}; padding: {{panel.padding | default: '8vw 5vw'}}; {% if panel.bg-color %}background-color: {{panel.bg-color}};{% endif %}">
+            <div>{{panel.top}}</div>
+            <div>{{panel.bottom}}</div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<style>
+  {% include repeated/styleSet.css %}
+
+  {% unless hscroll_styles_loaded %}
+  {% assign hscroll_styles_loaded = true %}
+  /* Mobile first: panels stack vertically */
+  .hscroll-track { display: flex; flex-direction: column; }
+  .hscroll-panel { width: 100%; min-height: 60vh; }
+
+  @media (min-width: 768px) {
+    .hscroll-sticky {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: clip; /* hides the off-screen panels without breaking sticky */
+    }
+    .hscroll-track {
+      flex-direction: row;
+      height: 100%;
+      width: max-content;
+      will-change: transform;
+    }
+    .hscroll-panel {
+      flex: 0 0 auto;
+      width: var(--panel-width);
+      height: 100%;
+      min-height: 0;
+    }
+  }
+  {% endunless %}
+</style>
+
+{% unless hscroll_script_loaded %}
+{% assign hscroll_script_loaded = true %}
+<script>
+  (function () {
+    const sections = Array.from(document.querySelectorAll('[data-hscroll]'));
+    if (!sections.length) return;
+    const desktop = window.matchMedia('(min-width: 768px)');
+
+    function measure() {
+      sections.forEach(function (section) {
+        const track = section.querySelector('.hscroll-track');
+        if (!desktop.matches) {
+          section.style.height = '';
+          track.style.transform = '';
+          section._distance = 0;
+          return;
+        }
+        // How far the row has to travel sideways
+        const distance = Math.max(0, track.scrollWidth - window.innerWidth);
+        section._distance = distance;
+        // Make the section tall enough that scrolling down by `distance` slides the whole row
+        section.style.height = (window.innerHeight + distance) + 'px';
+      });
+      update();
+    }
+
+    function update() {
+      sections.forEach(function (section) {
+        if (!section._distance) return;
+        const track = section.querySelector('.hscroll-track');
+        const scrolled = -section.getBoundingClientRect().top;
+        const progress = Math.min(Math.max(scrolled / section._distance, 0), 1);
+        track.style.transform = 'translate3d(' + (-progress * section._distance) + 'px, 0, 0)';
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { update(); ticking = false; });
+    }, { passive: true });
+
+    window.addEventListener('resize', measure);
+    window.addEventListener('load', measure); // re-measure once images have loaded
+    measure();
+  })();
+</script>
+{% endunless %}

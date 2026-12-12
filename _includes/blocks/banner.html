@@ -46,16 +46,32 @@
         {% endif %}
     {% endfor %}
     {% if block.media.image.src %}
+        {% comment %} background-attachment: fixed in the media settings pins the image in place while the section scrolls over it. clip-path keeps the fixed image inside this section. {% endcomment %}
+        {% if block.media.background-attachment == 'fixed' %}
+        <div class="absolute inset-0 [clip-path:inset(0)]">
+            <img class="fixed inset-0 h-screen w-full object-cover" src="{{block.media.image.src}}" alt="{{block.media.image.alt}}" style="
+                object-position: {{block.media.image.object-position}};
+                ">
+        </div>
+        {% elsif block.media.background-attachment == 'parallax' %}
+        {% comment %} background-attachment: parallax moves the image more slowly than the page. Styles are in the style tag at the bottom of this file. Don't use overflow-hidden on the wrapper: it stops the scroll animation from tracking the page. {% endcomment %}
+        <div class="absolute inset-0 [clip-path:inset(0)]">
+            <img class="parallax-img absolute left-0 w-full object-cover" src="{{block.media.image.src}}" alt="{{block.media.image.alt}}" style="
+                object-position: {{block.media.image.object-position}};
+                ">
+        </div>
+        {% else %}
         <div class="absolute inset-0">
             <img class="h-full w-full object-cover" src="{{block.media.image.src}}" alt="{{block.media.image.alt}}" style="
                 object-position: {{block.media.image.object-position}};
                 ">
         </div>
+        {% endif %}
 
     {% endif %}
     {% if block.media.video[0].src %}
         <div class="absolute inset-0">
-                <video width="320" height="240" 
+                <video width="320" height="240" loop muted
     class="absolute inset-0 h-full w-full object-cover object-center {% unless forloop.first %} lazy-vid {% endunless %}" autoplay="" placeholder="{{block.media.image.src}}" muted>      
     {% for video in block.media.video %}
       <source 
@@ -73,6 +89,27 @@
 
 <style>
    {% include repeated/styleSet.css %}
+
+   {% if block.media.background-attachment == 'parallax' %}
+   /* Parallax banner: the image is taller than its section and drifts down as the section scrolls past.
+      For a stronger effect, increase the height and the translateY values together. */
+   .parallax-img {
+     top: -15%;
+     height: 150%;
+   }
+   @supports (animation-timeline: view()) {
+     @media (prefers-reduced-motion: no-preference) {
+       .parallax-img {
+         animation: parallax linear both;
+         animation-timeline: view();
+       }
+       @keyframes parallax {
+         from { transform: translateY(-15%); }
+         to   { transform: translateY(15%); }
+       }
+     }
+   }
+   {% endif %}
 
    {% if block.content.content-under-image.column-count %} 
 @media (min-width: 756px) {

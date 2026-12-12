@@ -449,8 +449,20 @@ video {
 .relative {
   position: relative;
 }
+.sticky {
+  position: sticky;
+}
 .inset-0 {
   inset: 0px;
+}
+.left-0 {
+  left: 0px;
+}
+.left-\[2vw\] {
+  left: 2vw;
+}
+.top-\[2vw\] {
+  top: 2vw;
 }
 .z-10 {
   z-index: 10;
@@ -479,9 +491,6 @@ video {
 }
 .mb-5 {
   margin-bottom: 1.25rem;
-}
-.mb-6 {
-  margin-bottom: 1.5rem;
 }
 .mb-8 {
   margin-bottom: 2rem;
@@ -525,6 +534,9 @@ video {
 .h-full {
   height: 100%;
 }
+.h-screen {
+  height: 100vh;
+}
 .\!min-h-0 {
   min-height: 0px !important;
 }
@@ -534,11 +546,11 @@ video {
 .min-h-screen {
   min-height: 100vh;
 }
-.w-\[12rem\] {
-  width: 12rem;
-}
 .w-\[15rem\] {
   width: 15rem;
+}
+.w-\[18rem\] {
+  width: 18rem;
 }
 .w-auto {
   width: auto;
@@ -553,17 +565,26 @@ video {
 .max-w-\[1200px\] {
   max-width: 1200px;
 }
-.max-w-md {
-  max-width: 28rem;
+.max-w-xl {
+  max-width: 36rem;
+}
+.max-w-\[12rem\] {
+  max-width: 12rem;
 }
 .grow {
   flex-grow: 1;
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 .cursor-pointer {
   cursor: pointer;
 }
 .resize-none {
   resize: none;
+}
+.resize {
+  resize: both;
 }
 .columns-2 {
   -moz-columns: 2;
@@ -595,9 +616,6 @@ video {
 }
 .justify-between {
   justify-content: space-between;
-}
-.gap-10 {
-  gap: 2.5rem;
 }
 .gap-2 {
   gap: 0.5rem;
@@ -631,6 +649,9 @@ video {
 .gap-y-3 {
   row-gap: 0.75rem;
 }
+.overflow-hidden {
+  overflow: hidden;
+}
 .border {
   border-width: 1px;
 }
@@ -649,13 +670,9 @@ video {
 .border-beige-light\/20 {
   border-color: rgb(238 238 235 / 0.2);
 }
-.bg-\[\#2B3F50\] {
+.bg-dark {
   --tw-bg-opacity: 1;
-  background-color: rgb(43 63 80 / var(--tw-bg-opacity));
-}
-.bg-blue-darkest {
-  --tw-bg-opacity: 1;
-  background-color: rgb(43 63 80 / var(--tw-bg-opacity));
+  background-color: rgb(38 50 64 / var(--tw-bg-opacity));
 }
 .object-contain {
   -o-object-fit: contain;
@@ -678,8 +695,8 @@ video {
 .p-4 {
   padding: 1rem;
 }
-.p-\[5vw\] {
-  padding: 5vw;
+.p-\[20\%\] {
+  padding: 20%;
 }
 .px-5 {
   padding-left: 1.25rem;
@@ -692,10 +709,6 @@ video {
 .px-\[5vw\] {
   padding-left: 5vw;
   padding-right: 5vw;
-}
-.py-16 {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
 }
 .py-2 {
   padding-top: 0.5rem;
@@ -711,11 +724,20 @@ video {
 .pb-3 {
   padding-bottom: 0.75rem;
 }
+.pb-8 {
+  padding-bottom: 2rem;
+}
+.pb-\[10vh\] {
+  padding-bottom: 10vh;
+}
 .pl-\[10vw\] {
   padding-left: 10vw;
 }
 .pt-6 {
   padding-top: 1.5rem;
+}
+.pt-\[15vh\] {
+  padding-top: 15vh;
 }
 .text-left {
   text-align: left;
@@ -751,14 +773,11 @@ video {
 .text-\[max\(4vw\2c 4rem\)\] {
   font-size: max(4vw,4rem);
 }
-.text-\[max\(5vw\2c 5rem\)\] {
-  font-size: max(5vw,5rem);
+.text-\[max\(5vw\2c 2rem\)\] {
+  font-size: max(5vw,2rem);
 }
 .text-\[max\(6vw\2c 2rem\)\] {
   font-size: max(6vw,2rem);
-}
-.text-\[max\(6vw\2c 6rem\)\] {
-  font-size: max(6vw,6rem);
 }
 .text-base {
   font-size: 1rem;
@@ -779,9 +798,6 @@ video {
 .text-xs {
   font-size: 0.75rem;
   line-height: 1.2;
-}
-.text-\[max\(5vw\2c 2rem\)\] {
-  font-size: max(5vw,2rem);
 }
 .font-light {
   font-weight: 300;
@@ -818,10 +834,16 @@ video {
   --tw-text-opacity: 1;
   color: rgb(238 238 235 / var(--tw-text-opacity));
 }
+.text-beige-light\/70 {
+  color: rgb(238 238 235 / 0.7);
+}
 .transition {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
+}
+.\[clip-path\:inset\(0\)\] {
+  clip-path: inset(0);
 }
 
 /* Custom CSS */
@@ -831,6 +853,7 @@ video {
         --blue: '#3C6285';
         --blue-dark: '#2a445d';
         --blue-darkest: '#2B3F50';
+        --dark: '#263240'
         --beige-lightest: '#f7f8f6';
         --beige-light: '#eeeeeb';
         --beige: '#e7e8e3';
@@ -840,6 +863,22 @@ video {
 html {
   scroll-behavior: smooth; /* this enables smooth scrolling between internal links */
   color: #383232;
+}
+
+body {
+  position: relative;
+}
+
+.paper-overlay {
+  position: absolute;
+  top: 0; 
+  bottom:0;
+  left:0;
+  right:0;
+  mix-blend-mode: multiply;
+  background-image: url('/images/handmadepaper.webp');
+  z-index:100;
+  pointer-events: none;
 }
 
 * {
@@ -1029,9 +1068,6 @@ a {
   }
   .md\:flex-row {
     flex-direction: row;
-  }
-  .md\:items-start {
-    align-items: flex-start;
   }
   .md\:justify-between {
     justify-content: space-between;
